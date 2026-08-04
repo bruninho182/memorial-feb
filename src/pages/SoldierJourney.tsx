@@ -4,7 +4,8 @@ import soldiersData from '../data/soldiers.json';
 
 export default function SoldierJourney() {
   const { slug } = useParams<{ slug: string }>();
-  const soldier = soldiersData.find(s => s.slug === slug);
+  const soldiers = Array.isArray(soldiersData) ? soldiersData : [];
+  const soldier = soldiers.find(s => s.slug === slug);
 
   if (!soldier) return <div className="min-h-screen bg-militar-950 flex items-center justify-center"><span className="text-pergaminho">Pracinha não encontrado.</span></div>;
 
@@ -19,7 +20,7 @@ export default function SoldierJourney() {
             {soldier.full_name.charAt(0)}
           </div>
           <h1 className="font-display text-4xl font-bold mb-2">{soldier.full_name}</h1>
-          <p className="text-dourado-400">{soldier.rank} — {soldier.unit_id || 'Unidade não informada'}</p>
+          <p className="text-dourado-400">{soldier.rank} — {soldier.unit || 'Unidade não informada'}</p>
         </div>
         <div className="relative pl-8 border-l-2 border-dourado-700 space-y-8">
           {soldier.birth_date && (
@@ -32,15 +33,8 @@ export default function SoldierJourney() {
           <div className="relative">
             <div className="absolute w-4 h-4 bg-dourado-500 rounded-full -left-[9px] top-1" />
             <h3 className="font-bold text-dourado-400">Serviço na FEB</h3>
-            <p>{soldier.rank} — {soldier.unit_id || 'Unidade não informada'}</p>
+            <p>{soldier.rank} — {soldier.unit || 'Unidade não informada'}</p>
           </div>
-          {soldier.battles && soldier.battles.map((battleId: number) => (
-            <div key={battleId} className="relative">
-              <div className="absolute w-4 h-4 bg-red-500 rounded-full -left-[9px] top-1" />
-              <h3 className="font-bold text-red-400">Batalha</h3>
-              <p>ID: {battleId}</p>
-            </div>
-          ))}
           <div className="relative">
             <div className="absolute w-4 h-4 bg-green-500 rounded-full -left-[9px] top-1" />
             <h3 className="font-bold text-green-400">Status</h3>

@@ -125,11 +125,7 @@ export default function JornalDetalhe() {
             {jornal.sourceId && (
               <div className="card-museu p-6">
                 <h3 className="font-display text-lg font-bold text-militar-800 mb-3">Fonte</h3>
-                <SourceCitation 
-                  type="arquivo" 
-                  title="Acervo do jornal" 
-                  description={jornal.sourceId.toString()} 
-                />
+                <SourceCitation type="arquivo" title={`Fonte: ${jornal.sourceId}`} />
               </div>
             )}
           </div>

@@ -21,7 +21,7 @@ export default function Timeline() {
 
       {/* Timeline */}
       <div className="py-16 px-4">
-        <TimelineView eventos={timelineData} />
+        <TimelineView eventos={timelineData as any} />
       </div>
 
       {/* Nota sobre fontes */}

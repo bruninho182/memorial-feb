@@ -44,10 +44,9 @@ export default function Navbar() {
     return location.pathname.startsWith(path)
   }
 
-  const isSubActive = (sublinks: { to: string; disponivel?: boolean }[]) =>
+  const isSubActive = (sublinks: { to: string }[]) =>
     sublinks.some(sub => location.pathname.startsWith(sub.to))
 
-  // Atraso para fechar submenu (evita fechar acidentalmente)
   const handleMouseEnter = (label: string) => {
     if (timeoutRef.current) clearTimeout(timeoutRef.current)
     setSubmenuAberto(label)
@@ -56,7 +55,7 @@ export default function Navbar() {
   const handleMouseLeave = () => {
     timeoutRef.current = setTimeout(() => {
       setSubmenuAberto(null)
-    }, 150) // 150ms de atraso
+    }, 150)
   }
 
   return (
@@ -111,15 +110,11 @@ export default function Navbar() {
                       {link.sublinks.map((sub) => (
                         <Link
                           key={sub.to}
-                          to={sub.disponivel !== false ? sub.to : '#'}
-                          onClick={(e) => {
-                            if (sub.disponivel === false) e.preventDefault()
-                            setSubmenuAberto(null)
-                          }}
+                          to={sub.to}
+                          onClick={() => setSubmenuAberto(null)}
                           className={cn(
                             'block px-4 py-2 text-sm hover:bg-militar-700 hover:text-dourado-300 transition-colors',
-                            isActive(sub.to) && 'text-dourado-400 bg-militar-700/50 font-medium',
-                            sub.disponivel === false && 'opacity-50 cursor-not-allowed italic'
+                            isActive(sub.to) && 'text-dourado-400 bg-militar-700/50 font-medium'
                           )}
                         >
                           {sub.label}
@@ -175,15 +170,11 @@ export default function Navbar() {
                   {link.sublinks.map((sub) => (
                     <Link
                       key={sub.to}
-                      to={sub.disponivel !== false ? sub.to : '#'}
-                      onClick={(e) => {
-                        if (sub.disponivel === false) e.preventDefault()
-                        else setMenuAberto(false)
-                      }}
+                      to={sub.to}
+                      onClick={() => setMenuAberto(false)}
                       className={cn(
                         'block pl-6 pr-3 py-2 text-sm hover:bg-militar-700 transition-colors rounded-md',
-                        isActive(sub.to) && 'text-dourado-400 font-medium',
-                        sub.disponivel === false && 'opacity-50 italic'
+                        isActive(sub.to) && 'text-dourado-400 font-medium'
                       )}
                     >
                       {sub.label}

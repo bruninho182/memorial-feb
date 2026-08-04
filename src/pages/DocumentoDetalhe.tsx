@@ -1,5 +1,5 @@
 import { useParams, Link } from 'react-router-dom';
-import { ArrowLeft, FileText } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import documentsData from '../data/documents.json';
 import DocumentViewer from '../components/DocumentViewer';
 import SourceBadge from '../components/SourceBadge';
@@ -18,12 +18,12 @@ export default function DocumentoDetalhe() {
             <ArrowLeft className="w-4 h-4" /> Voltar
           </Link>
           <h1 className="font-display text-3xl font-bold">{doc.title}</h1>
-          <p className="text-feb-300 mt-2">{doc.document_type} — {doc.date}</p>
+          <p className="text-feb-300 mt-2">{doc.type} — {doc.date}</p>
         </div>
       </div>
       <div className="max-w-5xl mx-auto px-4 py-10">
-        {doc.file_url ? (
-          <DocumentViewer imageUrl={doc.file_url} title={doc.title} />
+        {doc.image ? (
+          <DocumentViewer imageUrl={doc.image} title={doc.title} />
         ) : (
           <p className="text-feb-500">Imagem do documento não disponível.</p>
         )}
@@ -33,7 +33,7 @@ export default function DocumentoDetalhe() {
             <p className="text-feb-700 whitespace-pre-line">{doc.transcription}</p>
           </div>
         )}
-        {doc.source && <div className="mt-4"><SourceBadge tipo="documento" descricao={doc.source} /></div>}
+        {doc.sourceId && <SourceBadge tipo="documento" descricao={`Fonte ${doc.sourceId}`} />}
       </div>
     </div>
   );

@@ -28,7 +28,7 @@ export default function Fotografias() {
           {fotos.map((foto, idx) => (
             <PhotoCard
               key={foto.id}
-              image={foto.file_url || foto.image}
+              image={foto.image}
               title={foto.title}
               onClick={() => setSelectedIndex(idx)}
             />
@@ -40,7 +40,7 @@ export default function Fotografias() {
         {selectedIndex !== null && (
           <PhotoViewer
             photos={fotos.map(p => ({
-              image: p.file_url || p.image,
+              image: p.image,
               title: p.title,
               date: p.date,
               location: p.location,

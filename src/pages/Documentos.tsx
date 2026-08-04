@@ -16,7 +16,9 @@ export default function Documentos() {
     <div className="min-h-screen">
       <div className="bg-militar-900 text-pergaminho py-12 border-b-2 border-dourado-600">
         <div className="max-w-4xl mx-auto px-4">
-          <h1 className="font-display text-3xl font-bold flex items-center gap-3"><FileText className="text-dourado-400" /> Documentos Históricos</h1>
+          <h1 className="font-display text-3xl font-bold flex items-center gap-3">
+            <FileText className="text-dourado-400" /> Documentos Históricos
+          </h1>
         </div>
       </div>
       <div className="max-w-7xl mx-auto px-4 py-10">
@@ -35,7 +37,7 @@ export default function Documentos() {
               key={doc.id}
               slug={doc.slug}
               title={doc.title}
-              type={doc.document_type}
+              type={doc.type}
               date={doc.date}
             />
           ))}

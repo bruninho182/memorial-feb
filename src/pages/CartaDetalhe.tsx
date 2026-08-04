@@ -6,7 +6,8 @@ import HistoricalNote from '../components/HistoricalNote';
 
 export default function CartaDetalhe() {
   const { slug } = useParams<{ slug: string }>();
-  const carta = lettersData.find(c => c.slug === slug);
+  const cartas: any[] = lettersData;
+  const carta = cartas.find(c => c.slug === slug);
 
   if (!carta) return <div className="text-center py-20">Carta não encontrada.</div>;
 

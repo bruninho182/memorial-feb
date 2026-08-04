@@ -1,15 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Shield } from 'lucide-react';
 
-// Dados estáticos de exemplo (você pode substituir pelo conteúdo que quiser)
-const exhibitionsData = [
-  // {
-  //   id: 1,
-  //   slug: 'monte-castello',
-  //   title: 'Monte Castello - A Batalha',
-  //   description: 'Exposição completa sobre a mais famosa batalha da FEB.',
-  // },
-];
+const exhibitionsData: any[] = [];
 
 export default function Exhibitions() {
   return (
