@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "slug": "mascarenhas-de-morais",
+    "full_name": "João Batista Mascarenhas de Morais",
+    "rank": "Marechal",
+    "role": "Comandante da FEB",
+    "category": "comandante",
+    "biography": "Comandante geral da Força Expedicionária Brasileira durante a Campanha da Itália. Liderou mais de 25 mil soldados brasileiros em combate e foi responsável por importantes vitórias como Monte Castello e Montese.",
+    "birth_date": "1883-11-13",
+    "death_date": "1968-09-17",
+    "photo_url": "https://museuvirtualdafeb.eb.mil.br/wp-content/uploads/2025/05/GenMascarenhas-205x271.jpeg",
+    "awards": [
+      "Medalha de Ouro da Vitória (EUA)",
+      "Cruz de Combate de 1ª Classe",
+      "Medalha de Campanha da Itália",
+      "Grande Oficial da Ordem do Mérito Militar",
+      "Medalha de Serviços de Guerra com Palma"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 2,
+    "slug": "zenobio-da-costa",
+    "full_name": "Zenóbio da Costa",
+    "rank": "General",
+    "role": "Comandante da Artilharia Divisionária",
+    "category": "comandante",
+    "biography": "General de brigada, comandou a artilharia da FEB com distinção. Teve papel decisivo no apoio de fogo durante as batalhas nos Apeninos, especialmente em Monte Castello.",
+    "birth_date": "1892-04-20",
+    "death_date": "1969-10-08",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Zen%C3%B3bio_da_Costa%2C_sem_data.tif/lossy-page1-250px-Zen%C3%B3bio_da_Costa%2C_sem_data.tif.jpg",
+    "awards": [
+      "Cruz de Combate de 1ª Classe",
+      "Medalha de Campanha da Itália",
+      "Ordem do Mérito Militar"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 3,
+    "slug": "max-wolff-filho",
+    "full_name": "Max Wolff Filho",
+    "rank": "Sargento",
+    "role": "Patrulheiro de Combate",
+    "category": "combatente",
+    "biography": "Sargento da FEB, destacou-se por sua bravura em patrulhas e combates. Morreu em ação em 12 de abril de 1945, durante a Batalha de Montese, sendo condecorado postumamente com a Cruz de Combate de 1ª Classe.",
+    "birth_date": "1911-07-19",
+    "death_date": "1945-04-12",
+    "photo_url": "https://www.subsecmilitar.rj.gov.br/sites/default/files/inline-images/WhatsApp%20Image%202020-04-13%20at%2017.50.43_0.jpeg",
+    "awards": [
+      "Cruz de Combate de 1ª Classe (postumamente)",
+      "Medalha de Campanha da Itália",
+      "Silver Star (EUA)"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 4,
+    "slug": "arlindo-lucio-da-silva",
+    "full_name": "Arlindo Lúcio da Silva",
+    "rank": "Sargento",
+    "role": "Comandante de Grupo de Combate",
+    "category": "combatente",
+    "biography": "Sargento da FEB, liderou seu grupo em diversas ações ofensivas. Foi ferido em combate e recebeu várias condecorações por sua atuação na Campanha da Itália.",
+    "birth_date": "1915-03-15",
+    "death_date": "1990-07-21",
+    "photo_url": "",
+    "awards": [
+      "Cruz de Combate de 2ª Classe",
+      "Medalha de Campanha da Itália"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 5,
+    "slug": "olympio-falconiere-da-cunha",
+    "full_name": "Olympio Falconière da Cunha",
+    "rank": "General",
+    "role": "Comandante da Infantaria Divisionária",
+    "category": "comandante",
+    "biography": "General de brigada, comandou a infantaria divisionária da FEB em momentos cruciais, incluindo a Ofensiva da Primavera. Foi um dos principais estrategistas brasileiros na Itália.",
+    "birth_date": "1892-04-20",
+    "death_date": "1969-10-08",
+    "photo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhF8U2CoU4-MPg5qDl8BrVYzPRzIixKV7iZTUreL38PNjzZ5f0mUbmRB67H30ptOX9YnMdHQQ7xDSZLUHxjHkmRHL9Gb3Auq3Bv7sAHU9KSgXW0pThNPFEnDRsO0V80E7027nKMc6gWxn7x/s320/43.jpg",
+    "awards": [
+      "Cruz de Combate de 1ª Classe",
+      "Ordem do Mérito Militar",
+      "Medalha de Campanha da Itália"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 6,
+    "slug": "elza-cansanção-medeiros",
+    "full_name": "Elza Cansanção Medeiros",
+    "rank": "Enfermeira",
+    "role": "Chefe do Serviço de Saúde",
+    "category": "saude",
+    "biography": "Enfermeira voluntária da FEB, atuou no hospital de campanha na Itália, cuidando de feridos brasileiros e aliados. Foi condecorada por seu serviço humanitário.",
+    "birth_date": "1918-06-15",
+    "death_date": "2005-03-20",
+    "photo_url": "https://i.pinimg.com/1200x/66/97/0b/66970bcd0d2e8667e2ba63066a508d7f.jpg",
+    "awards": [
+      "Medalha de Serviços de Guerra",
+      "Cruz de Mérito da Cruz Vermelha Brasileira"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 7,
+    "slug": "virginia-maria-de-niemeyer-portocarrero",
+    "full_name": "Virgínia Maria de Niemeyer Portocarrero",
+    "rank": "Enfermeira",
+    "role": "Enfermeira da FEB",
+    "category": "saude",
+    "biography": "Enfermeira da FEB, integrou a equipe de saúde que prestou assistência aos pracinhas na Itália. Representa a contribuição feminina na campanha.",
+    "birth_date": "1919-09-10",
+    "death_date": "2000-05-05",
+    "photo_url": "https://basearch.coc.fiocruz.br/uploads/r/fundacao-oswaldo-cruz-casa-de-oswaldo-cruz/c/6/3/c6358108dbe452ccc11734211340f20cc8dd39802780f076080e4afedc6e1e16/br_rjcoc_vp_03_06_v02_084_141.jpg",
+    "awards": [
+      "Medalha de Campanha da Itália",
+      "Medalha de Serviços de Guerra"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 8,
+    "slug": "joel-silveira",
+    "full_name": "Joel Silveira",
+    "rank": "Correspondente de Guerra",
+    "role": "Jornalista",
+    "category": "apoio",
+    "biography": "Jornalista brasileiro, cobriu a FEB na Itália como correspondente dos Diários Associados. Seus relatos ajudaram a informar o Brasil sobre a participação na guerra.",
+    "birth_date": "1910-12-05",
+    "death_date": "2003-08-16",
+    "photo_url": "https://www.forte.jor.br/wp-content/uploads/2018/09/Joel-Silveira.jpg",
+    "awards": [
+      "Medalha de Correspondente de Guerra"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 9,
+    "slug": "euclydes-barbosa",
+    "full_name": "Euclydes Barbosa",
+    "rank": "Soldado",
+    "role": "Atirador de Elite",
+    "category": "combatente",
+    "biography": "Soldado da FEB, destacou-se como atirador de elite em diversas operações. Recebeu a Cruz de Combate por sua precisão e coragem.",
+    "birth_date": "1920-02-10",
+    "death_date": "1995-08-12",
+    "photo_url": "",
+    "awards": [
+      "Cruz de Combate de 2ª Classe",
+      "Medalha de Campanha da Itália"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 10,
+    "slug": "osvaldo-cordeiro-de-farias",
+    "full_name": "Osvaldo Cordeiro de Farias",
+    "rank": "General",
+    "role": "Comandante do Destacamento FEB",
+    "category": "comandante",
+    "biography": "General brasileiro, um dos primeiros a comandar as tropas brasileiras na Itália antes da chegada de Mascarenhas de Morais. Teve papel fundamental na organização inicial da FEB.",
+    "birth_date": "1893-06-07",
+    "death_date": "1987-01-15",
+    "photo_url": "https://museuvirtualdafeb.eb.mil.br/wp-content/uploads/2025/05/Cordeiro-de-Farias.jpg",
+    "awards": [
+      "Cruz de Combate de 1ª Classe",
+      "Ordem do Mérito Militar",
+      "Medalha da Vitória"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 11,
+    "slug": "antonio-de-souza-junior",
+    "full_name": "Antônio de Souza Júnior",
+    "rank": "Cabo",
+    "role": "Mensageiro Motorizado",
+    "category": "combatente",
+    "biography": "Cabo da FEB, responsável por levar mensagens entre unidades sob fogo inimigo. Sua agilidade garantiu comunicação vital durante as batalhas.",
+    "birth_date": "1919-05-20",
+    "death_date": "1980-11-30",
+    "photo_url": "",
+    "awards": [
+      "Cruz de Combate de 2ª Classe",
+      "Medalha de Campanha da Itália"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 12,
+    "slug": "maria-luiza-marcilio",
+    "full_name": "Maria Luiza Marcílio",
+    "rank": "Enfermeira",
+    "role": "Enfermeira de Campanha",
+    "category": "saude",
+    "biography": "Enfermeira da FEB, atuou no atendimento de emergência aos soldados feridos. Foi homenageada por sua dedicação e humanidade.",
+    "birth_date": "1918-11-25",
+    "death_date": "2002-04-18",
+    "photo_url": "",
+    "awards": [
+      "Medalha de Serviços de Guerra"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 13,
+    "slug": "rubem-braga",
+    "full_name": "Rubem Braga",
+    "rank": "Correspondente de Guerra",
+    "role": "Jornalista e Escritor",
+    "category": "apoio",
+    "biography": "Escritor e jornalista brasileiro, cobriu a FEB como correspondente de guerra. Seus relatos poéticos e humanos trouxeram a realidade dos pracinhas para o público brasileiro.",
+    "birth_date": "1913-01-12",
+    "death_date": "1990-12-19",
+    "photo_url": "https://jornalismodeguerra.com/wp-content/uploads/2018/03/29339939_10211582591905375_1904332711716192256_o.jpg",
+    "awards": [
+      "Medalha de Correspondente de Guerra"
+    ],
+    "is_published": true
+  },
+  {
+    "id": 14,
+    "slug": "alberto-martins-torres",
+    "full_name": "Alberto Martins Torres",
+    "rank": "Capitão",
+    "role": "Comandante de Companhia",
+    "category": "combatente",
+    "biography": "Capitão da FEB, comandou uma companhia de infantaria em diversas ações ofensivas, incluindo a tomada de Montese. Foi condecorado por sua liderança em combate.",
+    "birth_date": "1915-08-05",
+    "death_date": "1990-03-10",
+    "photo_url": "https://jambock.com.br/v7/images/phocagallery/biosvol/torres/thumbs/phoca_thumb_m_im_torres_001.jpg",
+    "awards": [
+      "Cruz de Combate de 1ª Classe",
+      "Silver Star (EUA)",
+      "Medalha de Campanha da Itália"
+    ],
+    "is_published": true
+  }
+]

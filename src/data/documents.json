@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "slug": "relatorio-monte-castello-1945",
+    "title": "Relatório da Conquista de Monte Castello",
+    "type": "Relatório militar",
+    "date": "1945-02-22",
+    "location": "Monte Castello, Itália",
+    "author": "Comando da FEB",
+    "description": "Relatório oficial descrevendo a operação de conquista do Monte Castello. Documento histórico de demonstração — substituir por versão real do acervo.",
+    "image": "/assets/documents/placeholder-doc.jpg",
+    "transcription": "Este é um texto de demonstração para testar a interface. Deve ser substituído pela transcrição fiel do documento original assim que disponível.",
+    "archive": "Arquivo Histórico do Exército (simulação)",
+    "rights": "Demonstração — verificar direitos",
+    "sourceId": 1,
+    "relatedBattles": [1],
+    "relatedPeople": [1],
+    "tags": ["monte-castello", "1945", "relatorio"],
+    "demonstracao": true
+  }
+]

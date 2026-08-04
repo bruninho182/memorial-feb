@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "slug": "jeep-willys",
+    "nome": "Jeep Willys MB",
+    "tipo": "Veículo leve de reconhecimento",
+    "origem": "Estados Unidos",
+    "descricao": "Veículo versátil usado para transporte de pessoal e suprimentos leves.",
+    "utilizacao_feb": "Comunicação e deslocamento rápido.",
+    "imagem": "/images/jeep.jpg",
+    "fontes": []
+  },
+  {
+    "id": 2,
+    "slug": "caminhao-gmc",
+    "nome": "Caminhão GMC CCKW",
+    "tipo": "Transporte pesado",
+    "origem": "Estados Unidos",
+    "descricao": "Caminhão 6x6 usado para logística e transporte de tropas.",
+    "utilizacao_feb": "Suprimento e movimentação de unidades.",
+    "imagem": "/images/gmc.jpg",
+    "fontes": []
+  }
+]

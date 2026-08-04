@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "slug": "jornal-feb-1945",
+    "name": "Diário de Notícias",
+    "date": "1945-02-25",
+    "edition": "Edição Extra",
+    "title": "Brasileiros conquistam Monte Castello",
+    "cover": "/assets/newspapers/placeholder-jornal.jpg",
+    "description": "Capa de jornal da época noticiando a vitória da FEB. (Demonstração — substituir por imagem real de jornal)",
+    "transcription": "As tropas brasileiras, em ação conjunta com forças americanas, tomaram o Monte Castello após semanas de duros combates... (texto simulado)",
+    "sourceId": null,
+    "tags": ["jornal", "monte-castello", "1945"],
+    "demonstracao": true
+  }
+]

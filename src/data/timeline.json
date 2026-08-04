@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "data": "1939-09-01",
+    "titulo": "Início da Segunda Guerra Mundial",
+    "descricao": "A Alemanha nazista invade a Polônia, dando início à Segunda Guerra Mundial. O Brasil, sob o governo de Getúlio Vargas, declara-se inicialmente neutro.",
+    "categoria": "mundial",
+    "local": "Europa",
+    "imagem": null,
+    "fonte_tipo": "livro",
+    "fonte_descricao": "História da Segunda Guerra Mundial — Antony Beevor"
+  },
+  {
+    "id": 2,
+    "data": "1942-02-15",
+    "titulo": "Torpedeamento do navio Buarque",
+    "descricao": "O navio mercante brasileiro Buarque é torpedeado por um submarino alemão U-432 na costa dos Estados Unidos. Foi um dos primeiros ataques a navios brasileiros.",
+    "categoria": "navios",
+    "local": "Costa dos EUA",
+    "imagem": null,
+    "fonte_tipo": "documento",
+    "fonte_descricao": "Arquivo Histórico da Marinha do Brasil"
+  },
+  {
+    "id": 3,
+    "data": "1942-08-22",
+    "titulo": "Brasil declara guerra ao Eixo",
+    "descricao": "Após o torpedeamento de diversos navios brasileiros, o presidente Getúlio Vargas declara guerra à Alemanha e à Itália. O Brasil entra oficialmente na Segunda Guerra Mundial.",
+    "categoria": "politico",
+    "local": "Rio de Janeiro",
+    "imagem": null,
+    "fonte_tipo": "arquivo",
+    "fonte_descricao": "Diário Oficial da União — 22 de agosto de 1942"
+  },
+  {
+    "id": 4,
+    "data": "1943-11-23",
+    "titulo": "Criação da Força Expedicionária Brasileira",
+    "descricao": "É oficialmente criada a Força Expedicionária Brasileira (FEB), com a missão de enviar tropas brasileiras para lutar ao lado dos Aliados na Europa.",
+    "categoria": "feb",
+    "local": "Rio de Janeiro",
+    "imagem": null,
+    "fonte_tipo": "documento",
+    "fonte_descricao": "Portaria Ministerial nº 4.744 — Ministério da Guerra"
+  },
+  {
+    "id": 5,
+    "data": "1944-01-02",
+    "titulo": "Início do treinamento intensivo",
+    "descricao": "Os primeiros soldados da FEB iniciam treinamento intensivo na Vila Militar do Rio de Janeiro e em outras localidades. Muitos enfrentam dificuldades com equipamentos e adaptação.",
+    "categoria": "feb",
+    "local": "Rio de Janeiro",
+    "imagem": null,
+    "fonte_tipo": "livro",
+    "fonte_descricao": "A FEB por um soldado — Joel Silveira"
+  },
+  {
+    "id": 6,
+    "data": "1944-07-02",
+    "titulo": "Primeiro embarque para a Itália",
+    "descricao": "O primeiro escalão da FEB embarca no Rio de Janeiro rumo à Itália a bordo do navio General Mann. O embarque é marcado por discursos emocionados e esperança.",
+    "categoria": "feb",
+    "local": "Rio de Janeiro",
+    "imagem": null,
+    "fonte_tipo": "arquivo",
+    "fonte_descricao": "Acervo do Exército Brasileiro"
+  },
+  {
+    "id": 7,
+    "data": "1944-07-16",
+    "titulo": "Chegada da FEB à Itália",
+    "descricao": "As primeiras tropas brasileiras chegam ao porto de Nápoles, na Itália. Os pracinhas enfrentam uma realidade muito diferente do que esperavam.",
+    "categoria": "feb",
+    "local": "Nápoles, Itália",
+    "imagem": null,
+    "fonte_tipo": "documento",
+    "fonte_descricao": "Relatório oficial da FEB — Expedição à Itália"
+  },
+  {
+    "id": 8,
+    "data": "1944-09-16",
+    "titulo": "Primeiras operações da FEB",
+    "descricao": "A FEB entra em combate pela primeira vez na região da Toscana, substituindo tropas americanas e francesas na linha de frente.",
+    "categoria": "batalha",
+    "local": "Toscana, Itália",
+    "imagem": null,
+    "fonte_tipo": "livro",
+    "fonte_descricao": "O Brasil na Segunda Guerra Mundial — Frank D. McCann"
+  },
+  {
+    "id": 9,
+    "data": "1944-11-24",
+    "titulo": "Primeiro ataque ao Monte Castello",
+    "descricao": "A FEB realiza seu primeiro ataque ao Monte Castello, uma posição fortemente defendida pelos alemães. O ataque não obtém sucesso devido ao terreno difícil e ao clima severo.",
+    "categoria": "batalha",
+    "local": "Monte Castello, Itália",
+    "imagem": null,
+    "fonte_tipo": "arquivo",
+    "fonte_descricao": "Relatório de Operações da FEB"
+  },
+  {
+    "id": 10,
+    "data": "1945-02-21",
+    "titulo": "Conquista do Monte Castello",
+    "descricao": "Após meses de tentativas, a FEB conquista o Monte Castello em uma operação conjunta. A vitória se torna um dos símbolos mais importantes da campanha brasileira.",
+    "categoria": "batalha",
+    "local": "Monte Castello, Itália",
+    "imagem": null,
+    "fonte_tipo": "livro",
+    "fonte_descricao": "A Cobra Fumou — César Campiani"
+  },
+  {
+    "id": 11,
+    "data": "1945-03-05",
+    "titulo": "Tomada de Castelnuovo",
+    "descricao": "A FEB conquista a cidade de Castelnuovo, em uma das operações mais importantes da campanha italiana. A batalha demonstra a capacidade de combate das tropas brasileiras.",
+    "categoria": "batalha",
+    "local": "Castelnuovo, Itália",
+    "imagem": null,
+    "fonte_tipo": "documento",
+    "fonte_descricao": "Arquivo Histórico do Exército — Campanha da Itália"
+  },
+  {
+    "id": 12,
+    "data": "1945-04-14",
+    "titulo": "Ofensiva da Primavera — Batalha de Montese",
+    "descricao": "A FEB participa da Ofensiva da Primavera, uma das últimas grandes operações na Itália. A batalha de Montese é considerada uma das mais difíceis enfrentadas pelos brasileiros.",
+    "categoria": "batalha",
+    "local": "Montese, Itália",
+    "imagem": null,
+    "fonte_tipo": "livro",
+    "fonte_descricao": "Montese: A Batalha — Historiografia da FEB"
+  },
+  {
+    "id": 13,
+    "data": "1945-04-28",
+    "titulo": "Rendição alemã em Fornovo di Taro",
+    "descricao": "A FEB captura e força a rendição da 148ª Divisão de Infantaria alemã em Fornovo di Taro. É uma das maiores vitórias brasileiras na campanha.",
+    "categoria": "batalha",
+    "local": "Fornovo di Taro, Itália",
+    "imagem": null,
+    "fonte_tipo": "arquivo",
+    "fonte_descricao": "Relatório de Rendição — 148ª Divisão Alemã"
+  },
+  {
+    "id": 14,
+    "data": "1945-05-08",
+    "titulo": "Fim da guerra na Europa",
+    "descricao": "A Alemanha se rende incondicionalmente, encerrando a Segunda Guerra Mundial na Europa. A FEB permanece na Itália por mais alguns meses.",
+    "categoria": "mundial",
+    "local": "Europa",
+    "imagem": null,
+    "fonte_tipo": "site",
+    "fonte_descricao": "Enciclopédia do Holocausto — Museu do Holocausto"
+  },
+  {
+    "id": 15,
+    "data": "1945-07-06",
+    "titulo": "Retorno da FEB ao Brasil",
+    "descricao": "Os primeiros contingentes da FEB começam a retornar ao Brasil. A recepção é marcada por festas e homenagens, mas muitos soldados sentem que o país já havia esquecido a guerra.",
+    "categoria": "feb",
+    "local": "Rio de Janeiro",
+    "imagem": null,
+    "fonte_tipo": "livro",
+    "fonte_descricao": "O Retorno dos Pracinhas — Depoimentos e histórias"
+  }
+]

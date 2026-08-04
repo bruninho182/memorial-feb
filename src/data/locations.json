@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "nome": "Nápoles — Chegada da FEB",
+    "lat": 40.8359,
+    "lng": 14.2488,
+    "data": "1944-07-16",
+    "tipo": "chegada",
+    "descricao": "Porto onde os primeiros soldados brasileiros desembarcaram na Itália.",
+    "importancia": "Ponto de entrada da FEB no teatro de operações europeu."
+  },
+  {
+    "id": 2,
+    "nome": "Monte Castello",
+    "lat": 44.2217,
+    "lng": 10.9583,
+    "data": "1945-02-21",
+    "tipo": "batalha",
+    "descricao": "Local de uma das batalhas mais emblemáticas da FEB. Conquistado após meses de tentativas frustradas.",
+    "importancia": "Símbolo da persistência e bravura dos pracinhas brasileiros."
+  },
+  {
+    "id": 3,
+    "nome": "Castelnuovo",
+    "lat": 44.1358,
+    "lng": 10.4058,
+    "data": "1945-03-05",
+    "tipo": "batalha",
+    "descricao": "Cidade conquistada pela FEB em março de 1945, em operação que demonstrou a capacidade ofensiva brasileira.",
+    "importancia": "Vitória importante no avanço aliado na região dos Apeninos."
+  },
+  {
+    "id": 4,
+    "nome": "Montese",
+    "lat": 44.2694,
+    "lng": 10.9333,
+    "data": "1945-04-14",
+    "tipo": "batalha",
+    "descricao": "Palco de uma das batalhas mais sangrentas da FEB durante a Ofensiva da Primavera.",
+    "importancia": "Considerada uma das operações mais difíceis enfrentadas pelos brasileiros."
+  },
+  {
+    "id": 5,
+    "nome": "Fornovo di Taro",
+    "lat": 44.6933,
+    "lng": 10.0972,
+    "data": "1945-04-28",
+    "tipo": "batalha",
+    "descricao": "Local onde a FEB forçou a rendição da 148ª Divisão de Infantaria alemã.",
+    "importancia": "Uma das maiores vitórias táticas da FEB na campanha."
+  },
+  {
+    "id": 6,
+    "nome": "Collecchio",
+    "lat": 44.7533,
+    "lng": 10.2153,
+    "data": "1945-04-26",
+    "tipo": "batalha",
+    "descricao": "Cidade onde ocorreram intensos combates durante as operações finais da FEB.",
+    "importancia": "Parte da ofensiva que levou à rendição alemã em Fornovo."
+  },
+  {
+    "id": 7,
+    "nome": "Pistoia",
+    "lat": 43.9303,
+    "lng": 10.9078,
+    "data": "1944-10-01",
+    "tipo": "base",
+    "descricao": "Cidade que serviu como base de operações e quartel-general avançado da FEB durante boa parte da campanha.",
+    "importancia": "Centro logístico e administrativo da FEB na Itália."
+  }
+]

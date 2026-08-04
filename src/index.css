@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-pergaminho text-feb-900;
+  }
+
+  ::selection {
+    @apply bg-dourado-300 text-feb-950;
+  }
+
+  /* Scrollbar elegante */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-feb-100;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-feb-400 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-feb-600;
+  }
+}
+
+@layer components {
+  .textura-papel {
+    @apply bg-papel-texture bg-pergaminho;
+  }
+
+  .card-museu {
+    @apply bg-white/90 backdrop-blur-sm border border-feb-200 rounded-lg shadow-lg
+           hover:shadow-xl transition-all duration-300;
+  }
+
+  .botao-museu {
+    @apply inline-flex items-center gap-2 px-6 py-3
+           bg-militar-700 text-pergaminho font-medium rounded-md
+           border border-militar-600
+           hover:bg-militar-600 hover:border-dourado-400
+           active:bg-militar-800
+           transition-all duration-300
+           shadow-md hover:shadow-lg
+           tracking-wide uppercase text-sm;
+  }
+
+  .botao-dourado {
+    @apply botao-museu bg-dourado-600 border-dourado-500
+           hover:bg-dourado-500 text-feb-950;
+  }
+
+  .link-museu {
+    @apply text-militar-700 hover:text-dourado-600 underline decoration-feb-300
+           hover:decoration-dourado-400 transition-all duration-200
+           underline-offset-4;
+  }
+
+  .separador {
+    @apply w-24 h-0.5 bg-dourado-400 mx-auto my-6;
+  }
+
+  .fonte-historica {
+    @apply inline-flex items-center gap-1.5 px-3 py-1
+           bg-feb-100 text-feb-700 text-xs rounded-full
+           border border-feb-300 font-mono;
+  }
+}

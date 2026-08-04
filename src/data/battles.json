@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "slug": "monte-castello",
+    "nome": "Monte Castello",
+    "subtitulo": "A vitória da persistência",
+    "data_inicio": "1944-11-24",
+    "data_fim": "1945-02-21",
+    "local": "Monte Castello, Apeninos, Itália",
+    "coordenadas": { "lat": 44.2217, "lng": 10.9583 },
+    "descricao": "A Batalha de Monte Castello foi uma série de confrontos travados pela FEB contra as forças alemãs entrincheiradas nas montanhas dos Apeninos.",
+    "contexto": "Após desembarcar na Itália, a FEB assumiu posições na região dos Apeninos, enfrentando terreno montanhoso e inverno rigoroso.",
+    "importancia": "Símbolo da tenacidade brasileira. A vitória abriu caminho para o avanço aliado.",
+    "status": "Vitória brasileira",
+    "cronologia": [
+      { "data": "1944-11-24", "descricao": "Primeiro ataque fracassado devido ao terreno e clima.", "unidades": ["1º RI"], "coordenadas": { "lat": 44.22, "lng": 10.96 } },
+      { "data": "1944-11-29", "descricao": "Segundo ataque, também repelido.", "unidades": ["1º RI"], "coordenadas": { "lat": 44.221, "lng": 10.958 } },
+      { "data": "1945-02-21", "descricao": "Ataque final coordenado com a 10ª Divisão de Montanha americana, resultando na conquista.", "unidades": ["1º RI", "11º RI"], "coordenadas": { "lat": 44.2217, "lng": 10.9583 } }
+    ],
+    "unidades_envolvidas": ["1º Regimento de Infantaria", "11º Regimento de Infantaria", "Artilharia Divisionária"],
+    "comandantes": ["Gen. Mascarenhas de Morais", "Cel. Delmiro Pereira de Andrade"],
+    "soldados_relacionados": [1, 2],
+    "personagens_relacionados": [1],
+    "equipamentos_relacionados": [1, 2],
+    "armamentos_relacionados": [1, 3],
+    "veiculos_relacionados": [2],
+    "imagens": [
+      { "url": "/images/placeholder-batalha.jpg", "legenda": "Soldados brasileiros em Monte Castello", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "A Cobra Fumou — César Campiani", "ano": 1995 }
+    ]
+  }
+]

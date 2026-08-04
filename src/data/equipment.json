@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "slug": "capacete-m1",
+    "nome": "Capacete M1",
+    "tipo": "Proteção",
+    "origem": "Estados Unidos",
+    "descricao": "Capacete de aço padrão do Exército dos EUA, utilizado pela FEB.",
+    "utilizacao": "Proteção individual em combate.",
+    "curiosidades": "Era pintado com a insígnia da FEB: uma cobra fumando cachimbo.",
+    "imagem": "/images/capacete.jpg",
+    "fontes": [
+      { "tipo": "documento", "descricao": "Manual do Soldado, 1943" }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "mochila-m1928",
+    "nome": "Mochila M1928",
+    "tipo": "Transporte",
+    "origem": "Estados Unidos",
+    "descricao": "Mochila de lona utilizada para carregar suprimentos pessoais.",
+    "utilizacao": "Carregar munição, comida e agasalhos.",
+    "curiosidades": null,
+    "imagem": "/images/mochila.jpg",
+    "fontes": []
+  }
+]

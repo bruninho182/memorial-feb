@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "slug": "a-cobra-fumou",
+    "title": "A Cobra Fumou",
+    "author": "César Campiani",
+    "year": 1995,
+    "publisher": "Editora Biblioteca do Exército",
+    "category": "Livro",
+    "description": "Obra de referência sobre a participação da FEB na Segunda Guerra Mundial.",
+    "isbn": "978-85-7011-234-7",
+    "cover": "/assets/books/placeholder-book.jpg",
+    "source": "Biblioteca do Exército",
+    "tags": ["livro", "historia", "feb"],
+    "demonstracao": false
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "slug": "soldados-monte-castello",
+    "title": "Soldados brasileiros em Monte Castello",
+    "date": "1945-02-21",
+    "location": "Monte Castello, Itália",
+    "description": "Fotografia demonstrativa de pracinhas após a vitória. (Imagem placeholder — substituir por foto real com licença adequada)",
+    "people": ["João da Silva (demonstração)"],
+    "unit": "1º Regimento de Infantaria",
+    "archive": "Acervo do Exército (simulação)",
+    "author": "Desconhecido",
+    "license": "Demonstração",
+    "source": "Demonstração",
+    "image": "/assets/photos/placeholder-photo.jpg",
+    "tags": ["monte-castello", "1945", "soldados"],
+    "demonstracao": true
+  }
+]

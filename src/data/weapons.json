@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "slug": "m1-garand",
+    "nome": "M1 Garand",
+    "tipo": "Fuzil semiautomático",
+    "origem": "Estados Unidos",
+    "calibre": ".30-06",
+    "descricao": "Fuzil principal da infantaria americana e da FEB.",
+    "utilizacao_feb": "Arma padrão dos atiradores.",
+    "imagem": "/images/m1garand.jpg",
+    "fontes": [
+      { "tipo": "livro", "descricao": "Armas da Segunda Guerra — Ian V. Hogg" }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "thompson-m1a1",
+    "nome": "Submetralhadora Thompson M1A1",
+    "tipo": "Submetralhadora",
+    "origem": "Estados Unidos",
+    "calibre": ".45 ACP",
+    "descricao": "Utilizada por oficiais e equipes de assalto.",
+    "utilizacao_feb": "Combate a curta distância.",
+    "imagem": "/images/thompson.jpg",
+    "fontes": [
+      { "tipo": "documento", "descricao": "Ordem de Batalha da FEB" }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "browning-m1919",
+    "nome": "Metralhadora Browning M1919",
+    "tipo": "Metralhadora média",
+    "origem": "Estados Unidos",
+    "calibre": ".30-06",
+    "descricao": "Metralhadora de apoio utilizada por equipes de infantaria.",
+    "utilizacao_feb": "Suporte de fogo em posições defensivas e ofensivas.",
+    "imagem": "/images/browning.jpg",
+    "fontes": []
+  }
+]
