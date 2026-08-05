@@ -1,8 +1,8 @@
-import { useState } from 'react';
-import { Calendar, MapPin, ChevronDown, ChevronUp } from 'lucide-react';
+import { Calendar } from 'lucide-react';
 
 interface TimelineEvento {
   data: string;
+  titulo?: string;
   descricao: string;
   unidades?: string[];
   coordenadas?: { lat: number; lng: number };
@@ -13,8 +13,6 @@ interface BattleTimelineProps {
 }
 
 export default function BattleTimeline({ eventos }: BattleTimelineProps) {
-  const [expandido, setExpandido] = useState<number | null>(null);
-
   return (
     <div className="space-y-4">
       {eventos.map((evento, idx) => (
@@ -24,6 +22,7 @@ export default function BattleTimeline({ eventos }: BattleTimelineProps) {
             <Calendar className="w-4 h-4" />
             <span>{evento.data}</span>
           </div>
+          {evento.titulo && <h4 className="font-bold text-militar-800">{evento.titulo}</h4>}
           <p className="text-feb-800">{evento.descricao}</p>
           {evento.unidades && (
             <p className="text-xs text-feb-500 mt-1">Unidades: {evento.unidades.join(', ')}</p>

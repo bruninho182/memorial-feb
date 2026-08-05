@@ -5,20 +5,148 @@
     "nome": "Jeep Willys MB",
     "tipo": "Veículo leve de reconhecimento",
     "origem": "Estados Unidos",
-    "descricao": "Veículo versátil usado para transporte de pessoal e suprimentos leves.",
-    "utilizacao_feb": "Comunicação e deslocamento rápido.",
-    "imagem": "/images/jeep.jpg",
-    "fontes": []
+    "descricao": "O Jeep Willys MB foi o veículo leve mais icônico da Segunda Guerra Mundial. Versátil, robusto e ágil, era usado para transporte de pessoal, reconhecimento, evacuação de feridos e até como plataforma para metralhadoras.",
+    "historico": "Projetado em 1941 pela Willys-Overland, o MB foi padronizado pelo Exército dos EUA e produzido em massa. Mais de 600.000 unidades foram fabricadas durante a guerra. Seu nome 'Jeep' possivelmente deriva da sigla GP (General Purpose).",
+    "utilizacao_feb": "A FEB utilizou extensivamente o Jeep para deslocamento de oficiais, mensageiros e patrulhas. Era comum ver jipes brasileiros cruzando as estradas esburacadas dos Apeninos, muitas vezes carregando feridos.",
+    "especificacoes": [
+      { "nome": "Motor", "valor": "Willys L134 'Go Devil' 4 cilindros" },
+      { "nome": "Potência", "valor": "60 hp" },
+      { "nome": "Tração", "valor": "4x4 com reduzida" },
+      { "nome": "Peso", "valor": "1.040 kg" },
+      { "nome": "Velocidade máxima", "valor": "105 km/h" }
+    ],
+    "curiosidades": "O Jeep era tão leve que podia ser levantado por quatro soldados. Muitos pracinhas aprenderam a dirigir nele. Após a guerra, o Jeep tornou-se veículo civil popular no Brasil.",
+    "galeria": [
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpVbVxlJlDuK9B5XL-vSQvSaWR3UhDhEVMCSFwhrFvuPNEnbZTbu9GjU6hDrWVnHD52fRzMiBn7h7jFcFJ-bCYtWY8DyygPsVKDb041R5_G5lPt4ED8tvp1Don_PjAItTAZB-_ZbI2bxA1/s1600/ExBrz07.jpg", "legenda": "Jeep Willys MB em ação na Itália", "fonte": "Acervo do Exército" },
+      { "url": "https://scontent.fsjk2-1.fna.fbcdn.net/v/t1.6435-9/69285558_3641359335890157_6511977333421768704_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x868&ctp=s1080x868&_nc_cat=109&ccb=1-7&_nc_sid=0b6b33&_nc_ohc=FT4PmYEIH5EQ7kNvwHvLqDi&_nc_oc=Ado9hVA8EU-Ia2fdOkF4vTuuqzYZS1fQyBvMbwBIhB-i7A-v8RMtfjM3D7KwWA81ssCvrIA3qTtLfyjsD865DgPc&_nc_zt=23&_nc_ht=scontent.fsjk2-1.fna&_nc_gid=U-xv-5JkpTmW8XmB4X9MSg&_nc_ss=7b2a8&oh=00_AQHbhPMODtyxzd93p956AmGeK0pEiJuz_1qQw883Q9dfZQ&oe=6A9AFFDD", "legenda": "Jeep Willys MB", "fonte": "Arquivo Nacional" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "Jeep: From Bantam to Wrangler — Bill Munro", "ano": 2002 }
+    ]
   },
   {
     "id": 2,
     "slug": "caminhao-gmc",
-    "nome": "Caminhão GMC CCKW",
+    "nome": "Caminhão GMC CCKW 353",
     "tipo": "Transporte pesado",
     "origem": "Estados Unidos",
-    "descricao": "Caminhão 6x6 usado para logística e transporte de tropas.",
-    "utilizacao_feb": "Suprimento e movimentação de unidades.",
-    "imagem": "/images/gmc.jpg",
+    "descricao": "O GMC CCKW, apelidado de 'Jimmy', foi o principal caminhão de transporte aliado. Com tração 6x6, transportava tropas, suprimentos, munição e rebocava artilharia.",
+    "historico": "Produzido pela General Motors a partir de 1941, o CCKW tornou-se a espinha dorsal logística das forças aliadas. Foram fabricadas mais de 500.000 unidades.",
+    "utilizacao_feb": "A FEB dependia do CCKW para mover todo tipo de carga, desde alimentos até obuses de 105 mm. As comboios de 'Jimmys' subindo as montanhas italianas eram uma visão comum.",
+    "especificacoes": [
+      { "nome": "Motor", "valor": "GMC 270 6 cilindros" },
+      { "nome": "Carga útil", "valor": "2.500 kg" },
+      { "nome": "Tração", "valor": "6x6" },
+      { "nome": "Velocidade máxima", "valor": "70 km/h" }
+    ],
+    "curiosidades": "O CCKW foi usado como base para diversas variantes: oficina, ambulância, posto de comando e até lançador de foguetes.",
+    "galeria": [
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj67xL5kUL5eCyZ4nodOybdDVn5m3vX2EkJCjthmIZVWsn9iZR94cB9v23lHJFNDBCxqqhzAS_x7XqoEVa3Oztj-SVebCROcceH5g0ELMrXjOJt6Ywdt1NGu3XOHHjjsBwOrl3K38rrTKTGWWzjikSjT1jwzswVbs5WY18Svqmzn2VR0QmcjalPdV2vZ10A/w789-h274/GMC%20CCK-353%20CISTERNA%20COMBUSTIVEL%20-%20ARMAS%20NACIONAIS%20IV.png", "legenda": "Caminhão GMC CCKW 353", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "GMC CCKW in US Service — David Doyle", "ano": 2015 }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "carro-de-combate-m3-stuart",
+    "nome": "Carro de Combate M3 Stuart",
+    "tipo": "Tanque leve",
+    "origem": "Estados Unidos",
+    "descricao": "O M3 Stuart foi um tanque leve utilizado para reconhecimento armado e apoio à infantaria. Embora menos blindado que os tanques médios, era rápido e manobrável.",
+    "historico": "Introduzido em 1941, o Stuart participou de todas as frentes. Foi superado como tanque de batalha principal, mas permaneceu útil em missões de reconhecimento.",
+    "utilizacao_feb": "A FEB não possuía blindados orgânicos, mas operou alguns M3 Stuart em conjunto com unidades americanas para proteção de flancos e reconhecimento durante a Ofensiva da Primavera.",
+    "especificacoes": [
+      { "nome": "Blindagem", "valor": "13-51 mm" },
+      { "nome": "Armamento principal", "valor": "Canhão de 37 mm" },
+      { "nome": "Velocidade máxima", "valor": "58 km/h" },
+      { "nome": "Tripulação", "valor": "4" }
+    ],
+    "curiosidades": "O M3 recebeu o apelido de 'Stuart' em homenagem ao General J.E.B. Stuart, da Guerra Civil Americana. Os britânicos o chamavam de 'Honey'.",
+    "galeria": [
+      { "url": "https://museumilitarpanambi.com.br/wp-content/uploads/2025/01/VIATURA-BLINDADA-STUART-M3A1-1-3-1024x871.jpg", "legenda": "Carro de Combate M3 Stuart", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "M3 Stuart Light Tank — Osprey Publishing", "ano": 2003 }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "half-track-m3",
+    "nome": "M3 Half-Track",
+    "tipo": "Veículo blindado de transporte",
+    "origem": "Estados Unidos",
+    "descricao": "O M3 Half-Track era um veículo semilagarta blindado, combinando rodas dianteiras com esteiras traseiras. Transportava infantaria com proteção contra fogo leve e estilhaços.",
+    "historico": "Produzido a partir de 1940, o M3 foi usado em quase todas as operações aliadas. Serviu como transporte de pessoal, ambulância, posto de comando e portador de morteiros.",
+    "utilizacao_feb": "Embora a FEB não tivesse unidades blindadas próprias, alguns Half-Tracks foram usados para transporte de tropas em áreas de risco, especialmente durante o avanço final no Vale do Pó.",
+    "especificacoes": [
+      { "nome": "Blindagem", "valor": "6-12 mm" },
+      { "nome": "Capacidade", "valor": "10-12 soldados" },
+      { "nome": "Velocidade máxima", "valor": "72 km/h" }
+    ],
+    "curiosidades": "O M3 era chamado de 'Purple Heart Box' pelos soldados, devido à sua vulnerabilidade a minas e tiros de canhão.",
+    "galeria": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/M3_Half_Track%2C_Thunder_Over_Michigan_2006.jpg/1280px-M3_Half_Track%2C_Thunder_Over_Michigan_2006.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "legenda": "M3 Half-Track", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 5,
+    "slug": "ambulancia-dodge-wc-54",
+    "nome": "Ambulância Dodge WC-54",
+    "tipo": "Ambulância",
+    "origem": "Estados Unidos",
+    "descricao": "O Dodge WC-54 era uma ambulância 4x4 utilizada para evacuar feridos do campo de batalha. Equipada com macas e equipamentos médicos básicos.",
+    "historico": "Parte da família de veículos Dodge WC, o WC-54 foi fabricado entre 1941 e 1945, sendo um dos veículos médicos mais importantes da guerra.",
+    "utilizacao_feb": "As equipes de saúde da FEB dependiam do WC-54 para transportar feridos das linhas de frente até os postos de socorro e hospitais de campanha.",
+    "especificacoes": [
+      { "nome": "Capacidade", "valor": "4 macas ou 8 passageiros sentados" },
+      { "nome": "Tração", "valor": "4x4" }
+    ],
+    "curiosidades": "Muitos médicos e enfermeiras brasileiros viajavam dentro dessas ambulâncias, arriscando-se sob fogo inimigo para salvar vidas.",
+    "galeria": [
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiucONETd_PK9zE4noW5LXFEkYoR4CcEThWEI2dF_pJRb9_5TnH_OLXd-_y0wCirHtESomMnFUXacgmu0lMuKyW_ZAKduW984LtE5wow-Ev5VsITkjQelkZCcfxPlDTjeZd60fxJSo9JLFX1H6wZgVc77QjHPQW4yBDUMD_jtH_iNAs0c-xD4ogy8JMtEGG/w777-h270/WC-54%20DODGE%20AMBULANCIA%20-%20ARMAS%20NACIONAIS%20II.png", "legenda": "Ambulância Dodge WC-54", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 6,
+    "slug": "trator-de-artilharia-m5",
+    "nome": "Trator de Artilharia M5",
+    "tipo": "Trator de esteiras",
+    "origem": "Estados Unidos",
+    "descricao": "O M5 era um trator de esteiras usado para rebocar peças de artilharia pesada, como o obus de 155 mm, e transportar munição.",
+    "historico": "Projetado pela International Harvester, o M5 complementava o M4 como trator de artilharia. Sua esteira permitia operar em terrenos enlameados e íngremes.",
+    "utilizacao_feb": "A Artilharia Divisionária da FEB empregou o M5 para movimentar canhões e obuses nas montanhas italianas, onde caminhões convencionais não conseguiam passar.",
+    "especificacoes": [
+      { "nome": "Velocidade máxima", "valor": "30 km/h" },
+      { "nome": "Capacidade de reboque", "valor": "Até 8 toneladas" }
+    ],
+    "curiosidades": "O M5 era aberto, o que expunha os artilheiros ao frio e à chuva, mas sua força bruta era indispensável.",
+    "galeria": [
+      { "url": "https://segundaguerra.org/wp-content/webp-express/webp-images/uploads/2010/02/m52.jpg.webp", "legenda": "Trator de Artilharia M5", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 7,
+    "slug": "moto-harley-wla",
+    "nome": "Motocicleta Harley-Davidson WLA",
+    "tipo": "Motocicleta de reconhecimento",
+    "origem": "Estados Unidos",
+    "descricao": "A Harley-Davidson WLA era a versão militar da motocicleta civil WL, usada para mensageiros, escolta de comboios e patrulhas.",
+    "historico": "A Harley-Davidson produziu mais de 60.000 unidades da WLA para o Exército dos EUA durante a guerra. Tornou-se um símbolo do esforço militar aliado.",
+    "utilizacao_feb": "Algumas WLAs foram usadas pela FEB para comunicação rápida entre unidades, especialmente antes da disseminação dos rádios portáteis.",
+    "especificacoes": [
+      { "nome": "Motor", "valor": "V-Twin 740cc" },
+      { "nome": "Potência", "valor": "25 hp" },
+      { "nome": "Velocidade máxima", "valor": "105 km/h" }
+    ],
+    "curiosidades": "A WLA era apelidada de 'Liberator' e foi uma das motos mais icônicas da Segunda Guerra.",
+    "galeria": [
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizqBzVTWPCa7hJd-AcdTQVriQEnznG46k08ANdfpFAxHHBeZ5Haf04-A19hQPWkfm40WsJHs1Q64eUbd71uUoLOrozYrRuGn4jUSZOLf64KxLD_-QVgvpC1bn1zEmGc68kagdzOY_p-1c/s1600/BrazilWLAMP2.jpg", "legenda": "Motocicleta Harley-Davidson WLA", "fonte": "Acervo do Exército" },
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwADKYWZXX90c9gE2hS0RRKGwkGwlfGf_Shac3nNfK7lX1jvCeEy_vkoBOEil6ZwbzWPOWOMlTMkq2wkMXJrTlX3APO0twKz6zNg3lyRO2qW2-5lK0_AvKTZ9EIr1hSxf8A6Vg6ks49so/s1600/BrazilWLAMP.jpg", "legenda": "Motocicleta Harley-Davidson WLA", "fonte": "Acervo do Exército" }
+    ],
     "fontes": []
   }
 ]

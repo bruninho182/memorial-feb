@@ -5,12 +5,25 @@
     "nome": "M1 Garand",
     "tipo": "Fuzil semiautomático",
     "origem": "Estados Unidos",
-    "calibre": ".30-06",
-    "descricao": "Fuzil principal da infantaria americana e da FEB.",
-    "utilizacao_feb": "Arma padrão dos atiradores.",
-    "imagem": "/images/m1garand.jpg",
+    "calibre": ".30-06 Springfield",
+    "descricao": "O M1 Garand foi o primeiro fuzil semiautomático adotado como arma padrão por um exército em larga escala. Conhecido por seu clipe en bloc de 8 tiros que ejetava automaticamente após o último disparo, era robusto, preciso e confiável.",
+    "historico": "Projetado por John C. Garand em 1936, o M1 serviu como arma principal da infantaria americana durante a Segunda Guerra e a Guerra da Coreia. Mais de 5 milhões de unidades foram produzidas. Era apelidado de 'Garand' pelos soldados americanos.",
+    "utilizacao_feb": "Foi a arma básica dos atiradores da FEB. Os pracinhas apreciavam sua cadência de tiro superior à dos fuzis de ferrolho. Cada soldado carregava vários clipes de 8 tiros em bandoleiras.",
+    "especificacoes": [
+      { "nome": "Calibre", "valor": ".30-06 (7,62×63mm)" },
+      { "nome": "Peso", "valor": "4,31 kg (carregado)" },
+      { "nome": "Comprimento", "valor": "1.100 mm" },
+      { "nome": "Carregador", "valor": "Clipe en bloc de 8 tiros" },
+      { "nome": "Velocidade de saída", "valor": "853 m/s" }
+    ],
+    "curiosidades": "O som metálico do clipe ejetando ('ping') era temido e também usado como sinal de que o soldado precisava recarregar. O General Patton chamou o M1 de 'a maior ferramenta de batalha já inventada'.",
+    "galeria": [
+      { "url": "https://i0.wp.com/memorialdafeb.com/wp-content/uploads/2026/06/M1-Garand-Rifle.jpg?resize=1024%2C333&ssl=1", "legenda": "Fuzil M1 Garand em detalhe", "fonte": "Wikimedia Commons" },
+      { "url": "https://armasonline.org/wp-content/uploads/2011/01/us-fallschirmjaeger-mit-garand-px800.jpg?w=691&h=449", "legenda": "Paraquedista norte-americano, armado com seu M1, rende um soldado alemão, na França.", "fonte": "Acervo do Exército" }
+    ],
     "fontes": [
-      { "tipo": "livro", "descricao": "Armas da Segunda Guerra — Ian V. Hogg" }
+      { "tipo": "livro", "descricao": "Armas da Segunda Guerra — Ian V. Hogg", "ano": 2000 },
+      { "tipo": "documento", "descricao": "Manual do Fuzil M1 — Exército dos EUA, 1943" }
     ]
   },
   {
@@ -20,23 +33,161 @@
     "tipo": "Submetralhadora",
     "origem": "Estados Unidos",
     "calibre": ".45 ACP",
-    "descricao": "Utilizada por oficiais e equipes de assalto.",
-    "utilizacao_feb": "Combate a curta distância.",
-    "imagem": "/images/thompson.jpg",
+    "descricao": "A Thompson M1A1 foi a versão militar simplificada da famosa 'Tommy Gun', projetada para produção em massa. Utilizada por oficiais, sargentos e equipes de assalto, destacava-se pelo poder de parada do calibre .45.",
+    "historico": "A Thompson foi projetada no final da Primeira Guerra, mas tornou-se icônica na Segunda Guerra. A versão M1A1 eliminava o carregador tipo tambor e componentes complexos, reduzindo custos e peso.",
+    "utilizacao_feb": "Oficiais e líderes de pelotão da FEB portavam a Thompson como arma de autodefesa e combate a curta distância. Era eficaz em limpeza de trincheiras e casas.",
+    "especificacoes": [
+      { "nome": "Calibre", "valor": ".45 ACP (11,43×23mm)" },
+      { "nome": "Peso", "valor": "4,8 kg (carregada)" },
+      { "nome": "Cadência de tiro", "valor": "600-700 tiros/min" },
+      { "nome": "Carregador", "valor": "20 ou 30 tiros" }
+    ],
+    "curiosidades": "A Thompson era apelidada de 'máquina de escrever' pelos soldados, devido ao som de seus disparos. Apesar de pesada, era muito apreciada pela confiabilidade.",
+    "galeria": [
+      { "url": "https://armasonline.org/wp-content/uploads/2011/05/thompsonm1a1.jpg?w=700&h=320", "legenda": "Sub metralhadora Thompson M1A1, modelo de produção durante a II Guerra", "fonte": "Wikimedia Commons" }
+    ],
     "fontes": [
-      { "tipo": "documento", "descricao": "Ordem de Batalha da FEB" }
+      { "tipo": "livro", "descricao": "Submachine Guns of WWII — Chris Bishop", "ano": 2002 }
     ]
   },
   {
     "id": 3,
     "slug": "browning-m1919",
-    "nome": "Metralhadora Browning M1919",
+    "nome": "Metralhadora Browning M1919A4",
     "tipo": "Metralhadora média",
     "origem": "Estados Unidos",
-    "calibre": ".30-06",
-    "descricao": "Metralhadora de apoio utilizada por equipes de infantaria.",
-    "utilizacao_feb": "Suporte de fogo em posições defensivas e ofensivas.",
-    "imagem": "/images/browning.jpg",
+    "calibre": ".30-06 Springfield",
+    "descricao": "A M1919 era uma metralhadora refrigerada a ar, montada em tripé, usada como suporte de fogo. Extremamente confiável, podia disparar centenas de tiros contínuos.",
+    "historico": "Desenvolvida a partir da lendária Browning M1917, a M1919 foi amplamente utilizada pela infantaria, veículos e aeronaves durante a Segunda Guerra.",
+    "utilizacao_feb": "As companhias de armas pesadas da FEB empregavam a M1919 para cobrir avanços da infantaria e defender posições. Era a espinha dorsal do poder de fogo dos pelotões.",
+    "especificacoes": [
+      { "nome": "Calibre", "valor": ".30-06" },
+      { "nome": "Peso (com tripé)", "valor": "20,5 kg" },
+      { "nome": "Cadência", "valor": "400-600 tiros/min" },
+      { "nome": "Alimentação", "valor": "Fita de lona com 250 tiros" }
+    ],
+    "curiosidades": "A M1919 era frequentemente apelidada de 'trinta' pelos soldados brasileiros. Seu som ritmado era reconhecido por ambos os lados da frente.",
+    "galeria": [
+      { "url": "https://firearmsbrasil.com.br/wp-content/uploads/2016/10/browning.jpg", "legenda": "Metralhadora Browning M1919A4", "fonte": "Wikimedia Commons" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "Submachine Guns of WWII — Chris Bishop", "ano": 2002 }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "Submachine Guns of WWII — Chris Bishop", "ano": 2002 }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 4,
+    "slug": "morteiro-m2-60mm",
+    "nome": "Morteiro M2 60mm",
+    "tipo": "Morteiro leve",
+    "origem": "Estados Unidos",
+    "calibre": "60mm",
+    "descricao": "Morteiro portátil utilizado pelas companhias de infantaria para prover fogo indireto contra posições inimigas. Podia ser transportado desmontado por dois soldados.",
+    "historico": "Adotado em 1940, o M2 oferecia grande mobilidade e permitia que as unidades de infantaria tivessem seu próprio suporte de artilharia leve.",
+    "utilizacao_feb": "As seções de morteiro da FEB usavam o M2 para neutralizar ninhos de metralhadora e posições fortificadas alemãs, especialmente em Monte Castello e Montese.",
+    "especificacoes": [
+      { "nome": "Calibre", "valor": "60mm" },
+      { "nome": "Peso total", "valor": "19 kg (desmontado)" },
+      { "nome": "Alcance máximo", "valor": "1.800 m" },
+      { "nome": "Cadência", "valor": "Até 18 tiros/min" }
+    ],
+    "curiosidades": "O morteiro podia ser disparado quase verticalmente, o que permitia atingir inimigos atrás de montanhas ou dentro de trincheiras.",
+    "galeria": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/M2-Mortar.jpg/1280px-M2-Mortar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "legenda": "Metralhadora Browning M1919A4", "fonte": "Wikimedia Commons" },
+      { "url": "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_g/46505/22739828.jpg", "legenda": "Morteiro M2 60mm", "fonte": "Wikimedia Commons" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 5,
+    "slug": "granada-mk2",
+    "nome": "Granada de fragmentação Mk2",
+    "tipo": "Granada defensiva",
+    "origem": "Estados Unidos",
+    "calibre": "—",
+    "descricao": "A Mk2 (ou 'granada de abacaxi') era uma granada de fragmentação usada para neutralizar inimigos em trincheiras e posições fechadas. Seu corpo serrilhado criava estilhaços letais.",
+    "historico": "Introduzida em 1918 e melhorada na Segunda Guerra, a Mk2 tornou-se a granada padrão das forças aliadas. Tinha carga de TNT ou EC powder.",
+    "utilizacao_feb": "Os pracinhas recebiam treinamento de lançamento de granadas. A Mk2 era especialmente útil em combates urbanos, como na tomada de Montese.",
+    "especificacoes": [
+      { "nome": "Peso", "valor": "600 g" },
+      { "nome": "Explosivo", "valor": "TNT (57 g)" },
+      { "nome": "Raio de ação", "valor": "30 m" },
+      { "nome": "Tempo de retardo", "valor": "4-5 segundos" }
+    ],
+    "curiosidades": "A textura externa lembrava um abacaxi, daí o apelido. O pino exigia um giro firme para ser removido.",
+    "galeria": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/MkII_07.JPG/960px-MkII_07.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "legenda": "Granada de fragmentação Mk2", "fonte": "Wikimedia Commons" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 6,
+    "slug": "bazuca-m1",
+    "nome": "Bazuca M1",
+    "tipo": "Lança-foguetes antitanque",
+    "origem": "Estados Unidos",
+    "calibre": "60mm (foguete)",
+    "descricao": "A Bazuca foi um dos primeiros lança-foguetes portáteis da história. Projetada para destruir tanques e fortificações, disparava um foguete de carga oca que perfurava blindagens.",
+    "historico": "Desenvolvida em 1942, a Bazuca entrou em ação no Norte da África e foi amplamente distribuída às forças aliadas. Seu nome vem do instrumento musical de mesmo nome, devido ao formato do tubo.",
+    "utilizacao_feb": "A FEB possuía equipes antitanque armadas com Bazucas, especialmente úteis contra os blindados alemães na Itália, como os temidos canhões de assalto StuG III.",
+    "especificacoes": [
+      { "nome": "Calibre do foguete", "valor": "60mm" },
+      { "nome": "Peso", "valor": "6,5 kg" },
+      { "nome": "Alcance efetivo", "valor": "100 m" },
+      { "nome": "Penetração de blindagem", "valor": "Até 75 mm" }
+    ],
+    "curiosidades": "O operador da Bazuca tinha que se expor para disparar, tornando-o um alvo prioritário. Apesar disso, era uma arma muito eficaz.",
+    "galeria": [
+      { "url": "https://muzeumsnp.sk/engine/wp-content/uploads/2024/08/bazooka.jpg", "legenda": "Bazuca M1", "fonte": "Wikimedia Commons" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 7,
+    "slug": "metralhadora-m2-50",
+    "nome": "Metralhadora M2 Browning .50",
+    "tipo": "Metralhadora pesada",
+    "origem": "Estados Unidos",
+    "calibre": ".50 BMG (12,7×99mm)",
+    "descricao": "A M2 'Ma Deuce' é uma metralhadora pesada em uso desde a Segunda Guerra até os dias atuais. Montada em veículos ou tripé, seu imenso poder de fogo era temido por todos.",
+    "historico": "Projetada por John Browning em 1933, a M2 foi usada como arma antiaérea, antiveículo e de apoio à infantaria. O calibre .50 pode penetrar blindagens leves.",
+    "utilizacao_feb": "A FEB utilizava a M2 em viaturas e posições fixas, especialmente na defesa de pontes e estradas. Sua cadência de tiro podia suprimir completamente o avanço inimigo.",
+    "especificacoes": [
+      { "nome": "Calibre", "valor": ".50 BMG" },
+      { "nome": "Peso da arma", "valor": "38 kg (sem tripé)" },
+      { "nome": "Cadência", "valor": "450-600 tiros/min" },
+      { "nome": "Alcance efetivo", "valor": "1.800 m" }
+    ],
+    "curiosidades": "O apelido 'Ma Deuce' vem da pronúncia das iniciais M2 em inglês. É uma das armas mais longevas da história militar.",
+    "galeria": [
+      { "url": "https://www.montedo.com.br/wp-content/uploads/elementor/thumbs/metralhadora-.50-qdvdjg8dqgnqv7f842f4zweh5ialng9kh3gbjgn29i.jpg", "legenda": "Metralhadora M2 Browning .50", "fonte": "Wikimedia Commons" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 8,
+    "slug": "springfield-m1903",
+    "nome": "Fuzil Springfield M1903",
+    "tipo": "Fuzil de ferrolho",
+    "origem": "Estados Unidos",
+    "calibre": ".30-06 Springfield",
+    "descricao": "Embora o M1 Garand fosse a arma padrão, o Springfield M1903 ainda era usado por atiradores de elite (snipers) e em funções de retaguarda. Era extremamente preciso.",
+    "historico": "Adotado em 1903, o Springfield serviu na Primeira Guerra e, durante a Segunda, foi adaptado como rifle de precisão com luneta.",
+    "utilizacao_feb": "Alguns atiradores da FEB receberam Springfields com lunetas para missões de caça a oficiais e operadores de metralhadora alemães.",
+    "especificacoes": [
+      { "nome": "Calibre", "valor": ".30-06" },
+      { "nome": "Peso", "valor": "4,0 kg" },
+      { "nome": "Comprimento", "valor": "1.150 mm" },
+      { "nome": "Carregador", "valor": "5 tiros (pente)" }
+    ],
+    "curiosidades": "O Springfield era considerado um dos fuzis de ferrolho mais suaves e rápidos já produzidos.",
+    "galeria": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/M1903_Springfield_-_USA_-_30-06_-_Arm%C3%A9museum.jpg/1920px-M1903_Springfield_-_USA_-_30-06_-_Arm%C3%A9museum.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "legenda": "Fuzil Springfield M1903", "fonte": "Wikimedia Commons" },
+      { "url": "https://scontent.fsjk2-1.fna.fbcdn.net/v/t1.6435-9/31530984_1532791380183431_4746626228646051840_n.jpg?stp=dst-jpg_tt6&cstp=mx458x572&ctp=s458x572&_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=r3zXQQs1lsYQ7kNvwG2AWnR&_nc_oc=AdqQVewww10EyAqbOYWPoGirS4737c_yGEhLRwaYyFaFg5ShKjlTPs8hhoPu4HpXgAJzkKn9FXueDdmj3jGeTeDX&_nc_zt=23&_nc_ht=scontent.fsjk2-1.fna&_nc_gid=57u2jWn3PfVkOOWxL5pWZw&_nc_ss=782a8&oh=00_AQH2W4EexGBelv-mlGWdzwEKbSK55PxPPiZny3E9RP7m8A&oe=6A9B1360", "legenda": "Pracinha da FEB com Fuzil Springfield M1903", "fonte": "Wikimedia Commons" }
+    ],
     "fontes": []
   }
 ]

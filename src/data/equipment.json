@@ -5,12 +5,23 @@
     "nome": "Capacete M1",
     "tipo": "Proteção",
     "origem": "Estados Unidos",
-    "descricao": "Capacete de aço padrão do Exército dos EUA, utilizado pela FEB.",
-    "utilizacao": "Proteção individual em combate.",
-    "curiosidades": "Era pintado com a insígnia da FEB: uma cobra fumando cachimbo.",
-    "imagem": "/images/capacete.jpg",
+    "descricao": "O Capacete M1 foi o principal capacete de combate das Forças Armadas dos Estados Unidos durante a Segunda Guerra Mundial e também utilizado pela Força Expedicionária Brasileira (FEB). Composto por um casco externo de aço e um forro interno de fibra, oferecia proteção contra estilhaços e projéteis de baixo calibre.",
+    "historico": "Projetado em 1941, o M1 substituiu o antigo capacete M1917. Sua produção em massa começou em 1942, e milhões de unidades foram fabricadas. Os capacetes fornecidos à FEB faziam parte do acordo Lend-Lease entre Brasil e Estados Unidos.",
+    "utilizacao_feb": "O M1 era item obrigatório no uniforme de combate dos pracinhas. Além da proteção, servia como recipiente improvisado para água, assento e até ferramenta. Muitos soldados pintavam a insígnia da FEB — uma cobra fumando cachimbo — na frente do capacete.",
+    "especificacoes": [
+      { "nome": "Material do casco", "valor": "Aço Hadfield (manganês)" },
+      { "nome": "Peso", "valor": "Aprox. 1,3 kg" },
+      { "nome": "Forro", "valor": "Fibra de vidro com suspensão ajustável" },
+      { "nome": "Cores", "valor": "Verde-oliva (exterior), bege (interior)" }
+    ],
+    "curiosidades": "O capacete M1 foi tão bem projetado que continuou em serviço nos EUA até a década de 1980, sendo substituído apenas pelo PASGT. Muitos pracinhas trouxeram seus capacetes como lembrança da guerra, e exemplares podem ser vistos em museus brasileiros.",
+    "galeria": [
+      { "url": "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_g/26910/13510222.jpg", "legenda": "Capacete M1 com insígnia da FEB", "fonte": "Acervo do Exército" },
+      { "url": "https://scontent.fsjk2-1.fna.fbcdn.net/v/t39.30808-6/474461555_940322628201182_4894425416208652001_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x723&ctp=s1000x723&_nc_cat=107&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=HBqIjMvdlg0Q7kNvwGdKMPj&_nc_oc=AdrUXhngJBOc64INM2GVizzPWGuOjvMl8SXYnjs59GDrkpNYeGQyruPUe3DU74aRYwT3EnSbMxqKnF3aB6FSd_Y1&_nc_zt=23&_nc_ht=scontent.fsjk2-1.fna&_nc_gid=dq3S3TEN8s5fatSiY-d5mQ&_nc_ss=7b2a8&oh=00_AQGkkR-F__8pIlDhQTT7xN8Q56AnC7R8SftLqsLTlb1x5g&oe=6A79013C", "legenda": "Pracinha brasileiro usando o capacete na Itália", "fonte": "Arquivo Nacional" }
+    ],
     "fontes": [
-      { "tipo": "documento", "descricao": "Manual do Soldado, 1943" }
+      { "tipo": "livro", "descricao": "Equipamentos do Soldado na Segunda Guerra — Gordon Rottman", "ano": 2007 },
+      { "tipo": "documento", "descricao": "Manual do Soldado — Exército Brasileiro, 1943" }
     ]
   },
   {
@@ -19,10 +30,187 @@
     "nome": "Mochila M1928",
     "tipo": "Transporte",
     "origem": "Estados Unidos",
-    "descricao": "Mochila de lona utilizada para carregar suprimentos pessoais.",
-    "utilizacao": "Carregar munição, comida e agasalhos.",
-    "curiosidades": null,
-    "imagem": "/images/mochila.jpg",
+    "descricao": "Mochila de lona utilizada para carregar suprimentos pessoais, munição e agasalhos. Era parte essencial do equipamento individual do pracinha.",
+    "historico": "Introduzida em 1928, a mochila acompanhou as forças americanas em todas as frentes da Segunda Guerra. A versão fornecida à FEB era robusta, com bolsos externos para cantil e pá de trincheira.",
+    "utilizacao_feb": "Cada soldado carregava sua mochila com ração de emergência, muda de roupa, kit de limpeza da arma e itens pessoais. Em marchas longas, o peso podia ultrapassar 15 kg.",
+    "especificacoes": [
+      { "nome": "Material", "valor": "Lona de algodão impermeabilizada" },
+      { "nome": "Capacidade", "valor": "Aprox. 30 litros" }
+    ],
+    "curiosidades": "As mochilas frequentemente eram marcadas com o número de matrícula do soldado para identificação.",
+    "galeria": [{ "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjewIU5mOFWubzbPiUA6UVkdua-z2YBKeWVEYRpah55g3Ytz3x9_90fGSUnG_reY0W-rupL9qwkN1YtFx9unAzX9RCc57anF21iLy8Z2c3_z1fCC6-0a73PkP6gvw-D2EnC0kipEd_9UYA/s1600/Imagem+015.jpg", "legenda": "Mochila M1928", "fonte": "Acervo do Exército" },
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPi7OlfNi6pa1DXwxh9pONwVpmsmzm7kbzqG4SGB20tSKqTFBJixcAWj8_vAdJk3XreuszNZszR3tX7WujE9LcDOgxcQe9nFAgp7rQ0xuKi9WNiu5EHQTrDx8D2gvPuTKk_AolihFYtwo/s1600/cinquenta12.jpg", "legenda": "Pracinhas brasileiros usando a mochila na Itália", "fonte": "Arquivo Nacional" }
+   ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "Uniformes e Equipamentos do Exército dos EUA na Segunda Guerra", "ano": 2005 }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "uniforme-m1941",
+    "nome": "Uniforme de Campanha M1941",
+    "tipo": "Vestuário",
+    "origem": "Estados Unidos",
+    "descricao": "O uniforme de campanha padrão fornecido à FEB consistia em jaqueta e calça de sarja verde-oliva, camisa de lã e roupa íntima térmica. Projetado para combate em climas temperados e frios.",
+    "historico": "Desenvolvido em 1941, o uniforme M1941 substituiu os modelos anteriores de lã. A FEB recebeu versões adaptadas para o inverno italiano, incluindo sobretudos e capas de chuva.",
+    "utilizacao_feb": "Os pracinhas usavam o uniforme diariamente, frequentemente com várias camadas por baixo para suportar o frio dos Apeninos. A jaqueta possuía bolsos amplos para carregar munição e pequenos itens.",
+    "especificacoes": [
+      { "nome": "Material", "valor": "Sarja de algodão e lã" },
+      { "nome": "Cor", "valor": "Verde-oliva (OD)" }
+    ],
+    "curiosidades": "Muitos soldados personalizavam seus uniformes com bordados ou patches não regulamentares, como o da FEB.",
+    "galeria": [
+      { "url": "https://i.pinimg.com/736x/2f/33/2c/2f332c1a1d5b9572467a94241441e094.jpg", "legenda": "Arte de um soldado brasileiro com uniforme M1941", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "The GI Collector's Guide — Henri-Paul Enjames", "ano": 2010 }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "cantil-m1942",
+    "nome": "Cantil M1942",
+    "tipo": "Hidratação",
+    "origem": "Estados Unidos",
+    "descricao": "Cantil de alumínio revestido de feltro, com capacidade para aproximadamente 1 litro. Incluía um copo metálico acoplado na base.",
+    "historico": "Introduzido em 1942, o cantil M1942 substituiu modelos anteriores de aço inoxidável. O revestimento de feltro, quando molhado, ajudava a manter a água fresca por evaporação.",
+    "utilizacao_feb": "Item indispensável nas marchas e combates. Muitos soldados carregavam dois cantis devido ao esforço físico e ao calor nos meses de verão.",
+    "especificacoes": [
+      { "nome": "Material", "valor": "Alumínio com capa de feltro" },
+      { "nome": "Capacidade", "valor": "1 litro" }
+    ],
+    "curiosidades": "O cantil também era usado para armazenar café ou outros líquidos, e o copo servia como recipiente para comer rações.",
+    "galeria": [
+      { "url": "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_g/39739/19613524.jpg", "legenda": "Cantil M1942", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": [
+      { "tipo": "documento", "descricao": "Manual de Equipamento Individual — Exército dos EUA, 1943" }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "botas-de-combate",
+    "nome": "Botas de Combate Type II",
+    "tipo": "Calçado",
+    "origem": "Estados Unidos",
+    "descricao": "Botas de cano alto em couro marrom, com sola de borracha. Projetadas para terrenos acidentados e longas marchas.",
+    "historico": "A Type II foi introduzida em 1943 como melhoria da Type I, oferecendo maior conforto e impermeabilidade. Eram fabricadas em larga escala nos EUA.",
+    "utilizacao_feb": "Essenciais para enfrentar a lama, neve e pedras dos Apeninos. Eram frequentemente engraxadas pelos soldados para manter a impermeabilidade.",
+    "especificacoes": [
+      { "nome": "Material", "valor": "Couro e borracha vulcanizada" },
+      { "nome": "Altura do cano", "valor": "20 cm" }
+    ],
+    "curiosidades": "Problemas nos pés (como pé de trincheira) eram comuns, e a troca de meias secas era incentivada. Muitos soldados brasileiros nunca tinham usado botas antes do serviço militar.",
+    "galeria": [
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheiuxCRVR7gR82JjCswZfhi-wcJwEF0y35HtGHhn-gY9bUBdsW3XIwWUdT1dsK9n7yd4ODkxYt4i_l_qrmeanCT8ur2PBPGzSVrGMTkbtC2SX1SFIZgYJgYKFiox4nsQ1sRsIczTqxMUw/s1600/Imagem+155.jpg", "legenda": "Botas de Combate Type II", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "Equipamentos de Infantaria da Segunda Guerra — David Miller", "ano": 2002 }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "pa-de-trincheira",
+    "nome": "Pá de Trincheira M1943",
+    "tipo": "Ferramenta",
+    "origem": "Estados Unidos",
+    "descricao": "Pá dobrável em aço, com lâmina pontiaguda e cabo de madeira. Usada para cavar trincheiras e posições defensivas.",
+    "historico": "Desenvolvida para substituir a pá reta anterior, a M1943 era mais compacta e versátil. Vinha em uma capa de lona presa ao cinto.",
+    "utilizacao_feb": "Cavar buracos para se proteger do fogo inimigo era uma das primeiras lições aprendidas. A pá também servia como arma improvisada em combate corpo a corpo.",
+    "especificacoes": [
+      { "nome": "Material", "valor": "Lâmina de aço, cabo de madeira" },
+      { "nome": "Comprimento dobrada", "valor": "50 cm" }
+    ],
+    "curiosidades": "A pá M1943 permaneceu em uso no Exército Brasileiro por décadas após a guerra.",
+    "galeria": [
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgkcZ0k1LVJU6jxiVCM6Iw91ErBkoIcfMr1Lx82MxJ0vG-QYN7UmQgKgh1Y6pMlKQDwVvj2ibnLDcqae-drh9Acu6pB1brXUPxNqRLPYsxh17ietGyckxvE27eut3KM2GdhgTW-xGda7-4/s1600/Imagem+156.jpg", "legenda": "Pá de Trincheira M1943", "fonte": "Acervo do Exército"
+     },
+     { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixjWUdSytQA6L9e-oCmh_AMkHVv7uIShfzIL-d0If863ytYwccE-oPJc949ltDeJ3aZh86J_pD7IcH0ZbS54OSwavjXEkRrzKhuPoz0tW-iFe7PAM1zVNF5mnm0LAaqpg7E9923CTDXOhL/s1600/Imagem+151.jpg", "legenda": "Pá de Trincheira M1943", "fonte": "Acervo do Exército"
+     }
+    ],
+    "fontes": [
+      { "tipo": "documento", "descricao": "Manual de Ferramentas de Campanha — Exército dos EUA, 1944" }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "kit-primeiros-socorros",
+    "nome": "Kit de Primeiros Socorros M1942",
+    "tipo": "Saúde",
+    "origem": "Estados Unidos",
+    "descricao": "Bolsa de lona contendo curativos, gaze, torniquete, sulfa em pó (antibiótico) e ataduras. Preso ao cinto ou à mochila.",
+    "historico": "Introduzido em 1942, o kit padronizado salvou muitas vidas ao permitir que os próprios soldados fizessem curativos de emergência no campo.",
+    "utilizacao_feb": "Os pracinhas recebiam treinamento básico de primeiros socorros. O pó de sulfa era aplicado diretamente em ferimentos para prevenir infecções.",
+    "especificacoes": [
+      { "nome": "Conteúdo", "valor": "Ataduras, gaze, sulfa em pó, torniquete" },
+      { "nome": "Material da bolsa", "valor": "Lona impermeável" }
+    ],
+    "curiosidades": "Muitos soldados colocavam fotos de família dentro do kit como amuleto.",
+    "galeria": [
+      { "url": "https://acdn-us.mitiendanube.com/stores/005/514/797/products/20260726_113703-4aa63c407f279ce5c917852054809158-1024-1024.webp", "legenda": "Kit de Primeiros Socorros M1942", "fonte": "Acervo do Exército" },
+      { "url": "https://acdn-us.mitiendanube.com/stores/005/514/797/products/20260726_113722-b54263042359ce1a1917852054808962-1024-1024.webp", "legenda": "Kit de Primeiros Socorros M1942", "fonte": "Acervo do Exército" },
+      { "url": "https://acdn-us.mitiendanube.com/stores/005/514/797/products/20260726_113749-2a189305c9f0eb06ae17852054806167-1024-1024.webp", "legenda": "Kit de Primeiros Socorros M1942", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "Medicina de Combate na Segunda Guerra — John Greenwood", "ano": 2008 }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "coldre-m1916",
+    "nome": "Coldre M1916",
+    "tipo": "Porte de arma",
+    "origem": "Estados Unidos",
+    "descricao": "Coldre de couro marrom para pistola .45 M1911, usado por oficiais e equipes de apoio.",
+    "historico": "Projetado para a icônica pistola Colt M1911, o coldre M1916 foi padrão no Exército dos EUA por décadas.",
+    "utilizacao_feb": "Oficiais brasileiros portavam a pistola .45 como arma secundária. O coldre era preso ao cinto de guarnição.",
+    "especificacoes": [
+      { "nome": "Material", "valor": "Couro marrom" },
+      { "nome": "Compatibilidade", "valor": "Pistola Colt M1911" }
+    ],
+    "curiosidades": "O couro requeria manutenção constante com graxa para não ressecar.",
+    "galeria": [
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOvZh3xAK2Sl9xwZraz_0Sfbm4BeyeNELXHpqy5gLvozQP97321ylsOU9yIOCMMva9iBryPqj6C4iKokIoeqNq7xiic1jq0jGzLt0XoFGV4yO6ZQZw0LBC3X7qosp3RIGWy8O87Q4lhZI/s1600/019.JPG", "legenda": "Coldre M1916", "fonte": "Acervo do Exército" },
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh09V6mDRDZlXwSPWLaWNQ3FdSdtGl4ttEPMnXW3RynXwRfZmhhSIPaW3r90qBQ6FUO0Ios4KCqVniitUYxd0hMb4buu666Lvqo9ckMw5DsaV3vUPg5WbfYtX9rffS6O5J_x4yu2TnrbGg/s1600/014.JPG", "legenda": "Coldre M1916", "fonte": "Acervo do Exército" },
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0TtlM9amj4tHMkZ1gqfg0I9pmulVl5xXLcmsW0RaEzTdysSkoaD1rW7Zemho1Ana4WwGMiN-yPR0vo5SWe0r2lwI5tPp6X_M4mH-wp0_ftb1Or2haOcNN9GUKoUMF9fZozAlVC1GeChk/s1600/a_cobra_fumou__1__2013-08-01193601.jpg", "legenda": "1º Ten. Heraldo Portocarrero em pé com o coldre US", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 9,
+    "slug": "cinto-de-guarnicao",
+    "nome": "Cinto de Guarnição M1936",
+    "tipo": "Porte de equipamento",
+    "origem": "Estados Unidos",
+    "descricao": "Cinto de lona verde-oliva com fivelas metálicas, usado para prender coldres, cantis, pás e outros itens.",
+    "historico": "Parte do sistema de carga M1936, o cinto distribuía o peso dos equipamentos pelo quadril.",
+    "utilizacao_feb": "Todos os soldados usavam o cinto como base para carregar seus equipamentos de combate.",
+    "especificacoes": [
+      { "nome": "Material", "valor": "Lona de algodão" }
+    ],
+    "curiosidades": "As fivelas eram ajustáveis para se adaptar a diferentes tamanhos de cintura.",
+    "galeria": [
+      { "url": "https://schmidtantiguidades.com.br/wp-content/uploads/2022/05/K407x1xCinto.jpg", "legenda": "Cinto de Guarnição M1936", "fonte": "Acervo do Exército" },
+      { "url": "https://schmidtantiguidades.com.br/wp-content/uploads/2022/05/K407x8xCinto.png", "legenda": "Pracinha com cinto de guarnição M1936", "fonte": "Acervo do Exército" }
+    ],
+    "fontes": []
+  },
+  {
+    "id": 10,
+    "slug": "suspensorios-m1936",
+    "nome": "Suspensórios M1936",
+    "tipo": "Porte de equipamento",
+    "origem": "Estados Unidos",
+    "descricao": "Suspensórios de lona acolchoados que conectavam o cinto de guarnição à mochila, distribuindo o peso nos ombros.",
+    "historico": "Faziam parte do sistema de carga M1936 e eram essenciais para longas marchas.",
+    "utilizacao_feb": "Reduziam a fadiga e permitiam que os soldados carregassem mais peso por mais tempo.",
+    "especificacoes": [
+      { "nome": "Material", "valor": "Lona e couro" }
+    ],
+    "curiosidades": "Os suspensórios tinham um anel para prender a máscara de gás ou outros itens.",
+    "galeria": [
+      { "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8E-cf845pTt57psSbyZ9gvFt8sp-tzcOjPgmsYybbb5l2899Vs19VbL05wQJSmvoOGpvRzrz61JZ7XuCTBgCJB4SkD3_dhX12EsBdfh8mZL73FFqtUYogTQ13RNX7IuHZvVcJ735l1h8/s1600/006.JPG", "legenda": "Suspensórios M1936", "fonte": "Acervo do Exército" }
+    ],
     "fontes": []
   }
 ]

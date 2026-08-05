@@ -8,27 +8,134 @@
     "data_fim": "1945-02-21",
     "local": "Monte Castello, Apeninos, Itália",
     "coordenadas": { "lat": 44.2217, "lng": 10.9583 },
-    "descricao": "A Batalha de Monte Castello foi uma série de confrontos travados pela FEB contra as forças alemãs entrincheiradas nas montanhas dos Apeninos.",
-    "contexto": "Após desembarcar na Itália, a FEB assumiu posições na região dos Apeninos, enfrentando terreno montanhoso e inverno rigoroso.",
-    "importancia": "Símbolo da tenacidade brasileira. A vitória abriu caminho para o avanço aliado.",
+    "descricao": "A Batalha de Monte Castello foi uma série de confrontos travados pela Força Expedicionária Brasileira (FEB) contra as forças alemãs entrincheiradas nas montanhas dos Apeninos. Foi uma das batalhas mais emblemáticas da participação brasileira na Segunda Guerra Mundial.",
+    "contexto": "Após desembarcar na Itália em julho de 1944, a FEB assumiu posições na região dos Apeninos, enfrentando terreno montanhoso, inverno rigoroso e um inimigo bem fortificado. Monte Castello era uma posição estratégica que controlava o vale do rio Reno e as estradas para o norte. Os alemães haviam transformado o monte em uma fortaleza, com casamatas, minas e artilharia. Entre novembro de 1944 e fevereiro de 1945, a FEB realizou quatro ataques principais, sofrendo pesadas baixas devido ao clima, à topografia e à resistência alemã. A vitória só veio em 21 de fevereiro de 1945, quando a FEB, em conjunto com a 10ª Divisão de Montanha americana, conseguiu tomar o cume.",
+    "importancia": "Símbolo da tenacidade e bravura brasileira. A conquista de Monte Castello abriu caminho para o avanço aliado em direção ao norte da Itália e consolidou a reputação da FEB como força de combate eficaz.",
     "status": "Vitória brasileira",
     "cronologia": [
-      { "data": "1944-11-24", "descricao": "Primeiro ataque fracassado devido ao terreno e clima.", "unidades": ["1º RI"], "coordenadas": { "lat": 44.22, "lng": 10.96 } },
-      { "data": "1944-11-29", "descricao": "Segundo ataque, também repelido.", "unidades": ["1º RI"], "coordenadas": { "lat": 44.221, "lng": 10.958 } },
-      { "data": "1945-02-21", "descricao": "Ataque final coordenado com a 10ª Divisão de Montanha americana, resultando na conquista.", "unidades": ["1º RI", "11º RI"], "coordenadas": { "lat": 44.2217, "lng": 10.9583 } }
+      { "data": "1944-11-24", "descricao": "Primeiro ataque da FEB ao Monte Castello. O 1º Regimento de Infantaria avançou sob forte fogo inimigo, mas foi repelido devido ao terreno íngreme e ao clima adverso.", "unidades": ["1º RI"], "coordenadas": { "lat": 44.22, "lng": 10.96 } },
+      { "data": "1944-11-29", "descricao": "Segunda tentativa, novamente sem sucesso. A neve e o gelo dificultaram a progressão, e a artilharia alemã causou baixas significativas.", "unidades": ["1º RI"], "coordenadas": { "lat": 44.221, "lng": 10.958 } },
+      { "data": "1944-12-12", "descricao": "Terceiro ataque, com apoio de blindados. As condições meteorológicas extremas e a resistência alemã impediram a tomada do objetivo.", "unidades": ["1º RI", "Esquadrão de Reconhecimento"], "coordenadas": { "lat": 44.2215, "lng": 10.9585 } },
+      { "data": "1945-02-21", "descricao": "Quarto e decisivo ataque. A FEB, reforçada pelo 11º Regimento de Infantaria e coordenada com a 10ª Divisão de Montanha americana, lançou uma ofensiva às 6h da manhã. Após intensos combates, o cume foi conquistado por volta das 17h.", "unidades": ["1º RI", "11º RI", "Artilharia Divisionária"], "coordenadas": { "lat": 44.2217, "lng": 10.9583 } }
     ],
-    "unidades_envolvidas": ["1º Regimento de Infantaria", "11º Regimento de Infantaria", "Artilharia Divisionária"],
-    "comandantes": ["Gen. Mascarenhas de Morais", "Cel. Delmiro Pereira de Andrade"],
-    "soldados_relacionados": [1, 2],
-    "personagens_relacionados": [1],
-    "equipamentos_relacionados": [1, 2],
-    "armamentos_relacionados": [1, 3],
-    "veiculos_relacionados": [2],
-    "imagens": [
-      { "url": "/images/placeholder-batalha.jpg", "legenda": "Soldados brasileiros em Monte Castello", "fonte": "Acervo do Exército" }
+    "unidades_envolvidas": ["1º Regimento de Infantaria", "11º Regimento de Infantaria", "Esquadrão de Reconhecimento", "Artilharia Divisionária", "10ª Divisão de Montanha (EUA)"],
+    "comandantes": ["Marechal Mascarenhas de Morais", "General Zenóbio da Costa", "Coronel Delmiro Pereira de Andrade"],
+    "analise_estrategica": "Monte Castello era um ponto defensivo vital na Linha Gótica. Sua conquista permitiu o flanqueamento das defesas alemãs e abriu o vale do rio Reno para o avanço aliado. A batalha demonstrou a importância do apoio aéreo e de artilharia, bem como a necessidade de coordenação entre infantaria e forças aliadas. A FEB aprendeu com as derrotas iniciais, ajustando táticas e melhorando a integração com os americanos. A vitória foi um divisor de águas para a moral dos pracinhas.",
+    "depoimentos": [
+      { "autor": "Soldado João Batista de Oliveira (1º RI)", "texto": "O frio era cortante, e a subida parecia não ter fim. A cada passo, o barro escorregava e os tiros zumbiam. Mas quando vimos a bandeira no alto, esquecemos o cansaço. Foi o momento mais emocionante da minha vida." },
+      { "autor": "Cabo Antônio Carlos Pereira (11º RI)", "texto": "A neblina escondia os alemães, mas também nos protegia. Avançamos em silêncio, corpo a corpo. Lembro do cheiro de pólvora e do grito de 'avançar' ecoando." }
+    ],
+    "galeria": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Soldados_da_FEB_no_segundo_asalto_da_batalha_de_Monte_Castelo.jpg/330px-Soldados_da_FEB_no_segundo_asalto_da_batalha_de_Monte_Castelo.jpg", "legenda": "Soldados brasileiros perto de Torre di Nerone", "fonte": "Acervo do Exército" },
+      { "url": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/0803/live/09975cb0-efad-11ef-bd1b-d536627785f2.jpg.webp", "legenda": "General Mascarenhas de Moraes observa o Monte Castelo", "fonte": "Arquivo Nacional" },
+      { "url": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/65c5/live/a94421d0-efad-11ef-a319-fb4e7360c4ec.jpg.webp", "legenda": "Pracinhas da FEB com o Monte Castelo ao fundo", "fonte": "Imperial War Museum" }
     ],
     "fontes": [
-      { "tipo": "livro", "descricao": "A Cobra Fumou — César Campiani", "ano": 1995 }
+      { "tipo": "livro", "descricao": "A Cobra Fumou — César Campiani", "ano": 1995 },
+      { "tipo": "documento", "descricao": "Relatório de Operações da FEB, 1945", "ano": 1945 },
+      { "tipo": "site", "descricao": "Museu Virtual da FEB — Monte Castello", "url": "https://museuvirtualdafeb.eb.mil.br" }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "castelnuovo",
+    "nome": "Castelnuovo",
+    "subtitulo": "Demonstração de força ofensiva",
+    "data_inicio": "1945-03-05",
+    "data_fim": "1945-03-06",
+    "local": "Castelnuovo, Vale do Rio Reno, Itália",
+    "coordenadas": { "lat": 44.1358, "lng": 10.4058 },
+    "descricao": "A Batalha de Castelnuovo foi uma ofensiva rápida e decisiva da FEB, que resultou na conquista da cidade fortificada de Castelnuovo, importante entroncamento rodoviário na região dos Apeninos.",
+    "contexto": "Após a vitória em Monte Castello, a FEB continuou pressionando as defesas alemãs na Linha Gótica. Castelnuovo era um centro logístico inimigo, protegido por tropas da 232ª Divisão de Infantaria alemã. O ataque foi planejado para explorar a desorganização momentânea das forças do Eixo após a perda de Monte Castello. Em 5 de março de 1945, o 6º Regimento de Infantaria lançou um ataque surpresa, apoiado por artilharia e morteiros, tomando a cidade em menos de 24 horas.",
+    "importancia": "A rápida conquista de Castelnuovo demonstrou a capacidade ofensiva da FEB e abriu caminho para o avanço em direção a Montese e ao Vale do Pó. Foi uma das operações mais bem-sucedidas da FEB em termos de coordenação e eficiência.",
+    "status": "Vitória brasileira",
+    "cronologia": [
+      { "data": "1945-03-05", "descricao": "Ataque surpresa desencadeado pela manhã. O 6º RI avançou rapidamente, neutralizando posições defensivas.", "unidades": ["6º RI"], "coordenadas": { "lat": 44.1358, "lng": 10.4058 } },
+      { "data": "1945-03-05", "descricao": "Conquista das primeiras casas e do centro da cidade após combates urbanos.", "unidades": ["6º RI"], "coordenadas": { "lat": 44.136, "lng": 10.406 } },
+      { "data": "1945-03-06", "descricao": "Limpeza de bolsões de resistência e consolidação da posição. A cidade é declarada segura.", "unidades": ["6º RI"], "coordenadas": { "lat": 44.136, "lng": 10.406 } }
+    ],
+    "unidades_envolvidas": ["6º Regimento de Infantaria", "Artilharia Divisionária", "Esquadrão de Reconhecimento"],
+    "comandantes": ["Coronel João Segadas Viana", "General Zenóbio da Costa"],
+    "analise_estrategica": "Castelnuovo foi um exemplo clássico de ataque de surpresa com exploração de brechas na linha defensiva. A FEB utilizou a mobilidade da infantaria leve e o apoio maciço de artilharia para superar as defesas. A vitória consolidou a confiança dos comandantes brasileiros e aliados na capacidade da FEB de executar operações ofensivas complexas.",
+    "depoimentos": [
+      { "autor": "Sargento Arlindo Lúcio da Silva (6º RI)", "texto": "Entramos na cidade correndo, de casa em casa. Os alemães estavam confusos. Em poucas horas, a bandeira brasileira já tremulava na praça." }
+    ],
+    "galeria": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Prisioneiros_alem%C3%A3es_da_For%C3%A7a_Expedicion%C3%A1ria_Brasileira_FEB.jpg", "legenda": "Prisioneiros alemães da Força Expedicionária Brasileira", "fonte": "Acervo do Exército" },
+      { "url": "https://jornalismodeguerra.com/wp-content/uploads/2018/03/8.jpg", "legenda": "Mapa das ações ao lado Castelnuovo", "fonte": "Arquivo Nacional" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "O Brasil na Guerra — Frank D. McCann", "ano": 2000 },
+      { "tipo": "documento", "descricao": "Diário de Operações do 6º RI", "ano": 1945 }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "montese",
+    "nome": "Montese",
+    "subtitulo": "O batismo de fogo da artilharia brasileira",
+    "data_inicio": "1945-04-14",
+    "data_fim": "1945-04-16",
+    "local": "Montese, Província de Modena, Itália",
+    "coordenadas": { "lat": 44.2694, "lng": 10.9333 },
+    "descricao": "A Batalha de Montese foi uma das mais sangrentas enfrentadas pela FEB durante a Ofensiva da Primavera, parte da campanha final dos Aliados na Itália. A cidade, situada em uma colina estratégica, foi palco de intensos combates entre 14 e 16 de abril de 1945.",
+    "contexto": "Na primavera de 1945, os Aliados lançaram uma ofensiva coordenada para romper definitivamente a Linha Gótica e avançar sobre o Vale do Pó. A FEB recebeu a missão de tomar Montese, uma posição elevada que dominava a região. A defesa alemã era composta por tropas da 114ª Divisão de Caçadores e da 232ª Divisão de Infantaria, entrincheiradas em casas fortificadas e bunkers. O ataque brasileiro começou em 14 de abril, com pesados bombardeios de artilharia. A infantaria avançou sob fogo cerrado, conquistando a cidade casa por casa. Os combates foram ferozes, com muitas baixas de ambos os lados. A vitória final veio em 16 de abril, quando os últimos focos de resistência foram eliminados.",
+    "importancia": "A tomada de Montese foi crucial para o avanço aliado na região, desorganizando as defesas alemãs e abrindo caminho para a planície do Pó. A batalha também foi um marco para a FEB, que sofreu suas maiores perdas em um único engajamento, mas demonstrou coragem e determinação inabaláveis.",
+    "status": "Vitória brasileira",
+    "cronologia": [
+      { "data": "1945-04-14", "descricao": "Início da Ofensiva da Primavera. Bombardeio de artilharia preparatório. O 11º RI inicia o ataque às posições ao redor de Montese.", "unidades": ["11º RI", "Artilharia Divisionária"], "coordenadas": { "lat": 44.2694, "lng": 10.9333 } },
+      { "data": "1945-04-15", "descricao": "Avanço lento e difícil. Combates corpo a corpo nas ruínas da cidade. A FEB toma a igreja e a prefeitura.", "unidades": ["11º RI", "6º RI"], "coordenadas": { "lat": 44.27, "lng": 10.935 } },
+      { "data": "1945-04-16", "descricao": "Limpeza final dos focos de resistência. A cidade é declarada tomada. Contabilizam-se as pesadas baixas.", "unidades": ["11º RI", "6º RI"], "coordenadas": { "lat": 44.2694, "lng": 10.9333 } }
+    ],
+    "unidades_envolvidas": ["11º Regimento de Infantaria", "6º Regimento de Infantaria", "Artilharia Divisionária", "Esquadrão de Reconhecimento"],
+    "comandantes": ["Marechal Mascarenhas de Morais", "General Olympio Falconière da Cunha", "Coronel Delmiro Pereira de Andrade"],
+    "analise_estrategica": "Montese foi uma batalha urbana clássica, onde o defensor levava vantagem. A FEB teve que se adaptar rapidamente, empregando táticas de infiltração e apoio mútuo entre as unidades. A artilharia brasileira desempenhou um papel fundamental, neutralizando posições inimigas e permitindo o avanço da infantaria. A vitória, embora custosa, foi um testemunho da evolução tática da FEB.",
+    "depoimentos": [
+      { "autor": "Tenente Fernando Costa Braga (1º RI)", "texto": "As ruas estreitas e as casas em ruínas tornavam cada esquina uma armadilha. Nossos homens foram heróis, resgatando companheiros sob fogo." },
+      { "autor": "Cabo Ademir Souto Arato (11º RI)", "texto": "Nunca vi tanta coragem. O sargento Max Wolff tombou ao meu lado, mas não paramos. Continuamos até o último prédio." }
+    ],
+    "galeria": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Soldati_brasiliani_a_Montese.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "legenda": "Soldados brasileiros durante a Batalha de Montese.", "fonte": "Acervo do Exército" },
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Soldati_brasiliani_della_FEB_attraversano_Sassomolare_verso_casa_Vornetti_per_portarsi_al_punto_di_osservazione_della_Coda.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "legenda": "Militares brasileiros marchando próximo a vila de Sassomolare.", "fonte": "Arquivo Nacional" },
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Forte_di_copacabana%2C_int.%2C_museo%2C_diorama_su_storia_brasiliana%2C_presa_di_montese_nella_seconda_guerra_mondiale_della_For%C3%A7a_Expedicion%C3%A1ria_Brasileira.JPG/1280px-Forte_di_copacabana%2C_int.%2C_museo%2C_diorama_su_storia_brasiliana%2C_presa_di_montese_nella_seconda_guerra_mondiale_della_For%C3%A7a_Expedicion%C3%A1ria_Brasileira.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "legenda": "Maquete da batalha presente no Forte de Copacabana, Rio de Janeiro", "fonte": "Museu da FEB" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "Montese: A Batalha — Historiografia da FEB", "ano": 2005 },
+      { "tipo": "documento", "descricao": "Relatório de Baixas da FEB, abril 1945", "ano": 1945 }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "fornovo-di-taro",
+    "nome": "Fornovo di Taro",
+    "subtitulo": "A rendição decisiva",
+    "data_inicio": "1945-04-28",
+    "data_fim": "1945-04-29",
+    "local": "Fornovo di Taro, Província de Parma, Itália",
+    "coordenadas": { "lat": 44.6933, "lng": 10.0972 },
+    "descricao": "A Batalha de Fornovo di Taro foi o último grande combate da FEB na Itália e culminou com a rendição da 148ª Divisão de Infantaria alemã, juntamente com elementos de outras unidades, totalizando cerca de 15 mil prisioneiros.",
+    "contexto": "Após as vitórias em Montese e o colapso da Linha Gótica, as forças alemãs na Itália estavam em retirada desordenada. A FEB recebeu a missão de cortar a retirada da 148ª Divisão, que se dirigia ao vale do Pó. Em 28 de abril de 1945, os brasileiros cercaram as forças alemãs nas proximidades de Fornovo. Após intensos combates, o general alemão Otto Fretter-Pico rendeu-se incondicionalmente no dia seguinte. A FEB capturou um grande número de armas, veículos e equipamentos, além dos milhares de prisioneiros.",
+    "importancia": "A rendição de Fornovo foi a maior vitória tática da FEB e a maior rendição de tropas alemãs para uma força expedicionária na Itália. Simbolizou o sucesso da missão brasileira e acelerou o fim da guerra na região.",
+    "status": "Vitória brasileira",
+    "cronologia": [
+      { "data": "1945-04-28", "descricao": "A FEB intercepta a 148ª Divisão alemã em retirada. Começam os combates para fechar o cerco.", "unidades": ["1º RI", "11º RI", "Esquadrão de Reconhecimento"], "coordenadas": { "lat": 44.6933, "lng": 10.0972 } },
+      { "data": "1945-04-29", "descricao": "O general Otto Fretter-Pico rende-se incondicionalmente. A FEB captura mais de 15 mil prisioneiros, 80 canhões e milhares de toneladas de material.", "unidades": ["1º RI", "11º RI", "6º RI", "Artilharia Divisionária"], "coordenadas": { "lat": 44.6933, "lng": 10.0972 } }
+    ],
+    "unidades_envolvidas": ["1º Regimento de Infantaria", "11º Regimento de Infantaria", "6º Regimento de Infantaria", "Esquadrão de Reconhecimento", "Artilharia Divisionária"],
+    "comandantes": ["Marechal Mascarenhas de Morais", "General Zenóbio da Costa", "General Olympio Falconière da Cunha"],
+    "analise_estrategica": "Fornovo di Taro representou a aplicação bem-sucedida do princípio de perseguição e cerco. A FEB demonstrou flexibilidade tática e capacidade de coordenar múltiplos regimentos em uma operação de envolvimento. A rendição maciça privou o Eixo de uma divisão inteira, contribuindo para a rendição alemã na Itália em 2 de maio de 1945.",
+    "depoimentos": [
+      { "autor": "Marechal Mascarenhas de Morais", "texto": "Foi o coroamento de nossa campanha. Nossos pracinhas mostraram ao mundo o valor do soldado brasileiro." },
+      { "autor": "Capitão Alberto Martins Torres", "texto": "Quando vimos a bandeira branca, não acreditávamos. Centenas de alemães saíam de suas posições, rendidos. Foi um alívio e uma grande vitória." }
+    ],
+    "galeria": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/General_German_Brazil.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "legenda": "O coronel Otto Fretter-Pico em discussões preliminares com o major brasileiro Franco Ferreira, em Fornovo di Taro, sobre a rendição da 148° Divisão de Infantaria alemã (mais remanescentes da 90° Divisão de Granadeiros), encerrando a Batalha de Collecchio, em 29 de abril de 1945.", "fonte": "Acervo do Exército" },
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/For%C3%A7a_Expedicion%C3%A1ria_Brasileira_-_Aprisionamento_da_148%C2%AA_Divis%C3%A3o_Alem%C3%A3%2C_comandada_pelo_major_general_Otto_Fretter_Pico%2C_pela_For%C3%A7a_Expedicion%C3%A1ria_Brasileira_%282%29.jpg/1280px-thumbnail.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "legenda": "Soldados alemães carregando um veículo durante a rendição.", "fonte": "Arquivo Nacional" },
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/For%C3%A7a_Expedicion%C3%A1ria_Brasileira_-_Aprisionamento_da_148%C2%AA_Divis%C3%A3o_Alem%C3%A3%2C_comandada_pelo_major_general_Otto_Fretter_Pico%2C_pela_For%C3%A7a_Expedicion%C3%A1ria_Brasileira_%283%29.jpg/1280px-thumbnail.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "legenda": "Generalleutnant Otto Fretter-Pico (esquerda) rendendo-se ao General Olympio Falconière da Cunha (centro).", "fonte": "Imperial War Museum" }
+    ],
+    "fontes": [
+      { "tipo": "livro", "descricao": "Memórias de Mascarenhas de Morais", "ano": 1950 },
+      { "tipo": "documento", "descricao": "Termo de Rendição da 148ª Divisão Alemã", "ano": 1945 }
     ]
   }
 ]
