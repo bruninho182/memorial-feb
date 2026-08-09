@@ -60,6 +60,7 @@ export default function Footer() {
         {/* Linha de créditos */}
         <div className="mt-10 pt-6 border-t border-militar-800 text-center text-xs text-feb-500 space-y-2">
           <p>© {new Date().getFullYear()} Memorial Digital da FEB — Projeto educativo independente.</p>
+          <p>"Não deixar que a memória dos pracinhas seja esquecida."</p>
           <p className="flex items-center justify-center gap-2">
             Desenvolvido por
             <a 
@@ -72,7 +73,6 @@ export default function Footer() {
               Bruno Ferreira
             </a>
           </p>
-          <p>"Não deixar que a memória dos pracinhas seja esquecida."</p>
         </div>
       </div>
     </footer>
